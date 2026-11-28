@@ -5,7 +5,7 @@ const ui={
  cat_title:'{n}：無料オンラインツール',cat_desc:'{n}：ブラウザで動く無料のオンラインツール。登録不要、透かしなし。',
  about:'私たちについて',contact:'お問い合わせ',privacy:'プライバシーポリシー',terms:'利用規約',
  footer:'ブラウザで動く無料のオンラインツール集です。どのツールへも自由にリンクできます。',
- home:'ホーム',about_h:'',about_fmt:'{n}について',how_h:'使い方',tips_h:'ヒント',faq_h:'よくある質問',
+ home:'ホーム',about_h:'',about_fmt:'{n}について',how_h:'使い方',tips_h:'ヒント',faq_h:'よくある質問',related_h:'関連ツール',
  english:'このページを英語で読む',english_note:'ツール内のボタンや入力欄はまだ英語ですが、説明は日本語です。',
  more_en:'その他のツールは英語ページでご利用いただけます：すべて見る',
  home_title:'無料オンラインツール集：おすすめの無料ツール | Worlds Best Free Tools',

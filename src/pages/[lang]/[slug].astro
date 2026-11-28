@@ -1,18 +1,26 @@
 ---
 import Base from '../../layouts/Base.astro';
 import {LANGS,altsFor} from '../../i18n/index.mjs';
-import {live,SITE} from '../../data/tools.mjs';
+import {live,cats,SITE} from '../../data/tools.mjs';
+import {POPULAR} from '../../data/categories.mjs';
+import {CATNAMES} from '../../i18n/cats.mjs';
 import {iconFor} from '../../lib/icons.mjs';
 export function getStaticPaths(){const out=[];for(const [lang,L] of Object.entries(LANGS))for(const slug of Object.keys(L.tools)){const t=live.find(x=>x.slug===slug);if(t)out.push({params:{lang,slug},props:{lang,t}})}return out}
 const {lang,t}=Astro.props;const L=LANGS[lang],X=L.tools[t.slug],U=L.ui;
 const url=`${SITE}/${lang}/${t.slug}/`;
+const cat=cats.find(c=>c.slug===t.cat);const catName=cat?(CATNAMES[lang]?.[cat.slug]||cat.name):'';const catUrl=cat?`/${lang}/category/${cat.path}/`:'';
+// Related tools: the next 6 translated tools in the same category (circular, so link weight spreads), topped up with popular translated tools.
+const sameCat=live.filter(x=>x.cat===t.cat&&L.tools[x.slug]);const at=sameCat.findIndex(x=>x.slug===t.slug);
+const ring=[...sameCat.slice(at+1),...sameCat.slice(0,Math.max(at,0))].map(x=>x.slug);
+const rel=[...ring,...POPULAR.filter(sl=>sl!==t.slug&&L.tools[sl]&&!ring.includes(sl))].slice(0,6);
+const cut=(x,n)=>{if(x.length<=n)return x;const y=x.slice(0,n);const i=y.lastIndexOf(' ');return (i>n*0.6?y.slice(0,i):y).replace(/[,.;:、。，]+$/,'')+'…'};
 const ld=[
 {'@type':'WebApplication',name:X.name,url,description:X.desc,keywords:X.kw.join(', '),inLanguage:L.hreflang,applicationCategory:'UtilitiesApplication',operatingSystem:'Any',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},
 {'@type':'FAQPage',inLanguage:L.hreflang,mainEntity:X.faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
-{'@type':'BreadcrumbList',itemListElement:[[U.home,`${SITE}/${lang}/`],[X.name,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}];
+{'@type':'BreadcrumbList',itemListElement:[[U.home,`${SITE}/${lang}/`],...(cat?[[catName,SITE+catUrl]]:[]),[X.name,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}];
 ---
 <Base lang={lang} alts={altsFor(t.slug)} title={X.title} desc={X.desc} path={`/${lang}/${t.slug}/`} keywords={[...X.kw,'worlds best free tools']} ld={ld}>
-<p class="crumbs"><a href={`/${lang}/`}>{U.home}</a> / {X.name}</p>
+<p class="crumbs"><a href={`/${lang}/`}>{U.home}</a> / {cat&&<><a href={catUrl}>{catName}</a> / </>}{X.name}</p>
 <div class="hero"><Fragment set:html={iconFor(t,'big')}/><h1>{X.name}</h1><p class="lead">{X.desc}</p></div>
 <p style="text-align:center"><a href={`/${t.slug}/`} hreflang="en" lang="en">{U.english}</a></p>
 <section class="tool" id="tool" lang="en" dir="ltr" data-engine={t.engine} data-p={t.p} aria-label={X.name}><noscript>Please enable JavaScript to use this tool.</noscript><p class="tool-loading">Loading…</p></section>
@@ -21,6 +29,7 @@ const ld=[
 <h2>{U.how_h}</h2><ol>{X.s.map(x=><li>{x}</li>)}</ol>
 {X.t.length>0&&<><h2>{U.tips_h}</h2><ul>{X.t.map(x=><li>{x}</li>)}</ul></>}
 <h2>{U.faq_h}</h2>{X.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+{rel.length>0&&<section><h2>{U.related_h}</h2><div class="grid">{rel.map(sl=>{const R=L.tools[sl];const rt=live.find(x=>x.slug===sl);return <a href={`/${lang}/${sl}/`}><Fragment set:html={iconFor(rt)}/><span>{R.name}</span><small>{cut(R.desc,110)}</small></a>})}</div></section>}
 <p style="margin-top:28px;text-align:center"><small>{altsFor(t.slug).filter(a=>a.code!==lang).map((a,n)=><>{n>0?' · ':''}<a href={a.url} hreflang={a.lang} lang={a.lang}>{a.name}</a></>)}</small></p>
 <p style="margin-top:12px;text-align:center"><a href={`/${lang}/`}>{U.home}</a></p>
 </Base>

@@ -5,7 +5,7 @@ const ui={
  cat_title:'{n}：免費線上工具',cat_desc:'{n}：在瀏覽器中執行的免費線上工具。免註冊、無浮水印。',
  about:'關於我們',contact:'聯絡我們',privacy:'隱私權政策',terms:'使用條款',
  footer:'在瀏覽器中執行的免費線上工具。歡迎自由連結任何工具。',
- home:'首頁',about_h:'',about_fmt:'關於：{n}',how_h:'使用方式',tips_h:'小撇步',faq_h:'常見問題',
+ home:'首頁',about_h:'',about_fmt:'關於：{n}',how_h:'使用方式',tips_h:'小撇步',faq_h:'常見問題',related_h:'相關工具',
  english:'閱讀此頁面的英文版',english_note:'工具內的按鈕與欄位暫時為英文，說明為中文。',
  more_en:'其他工具提供英文版：查看全部',
  home_title:'免費線上工具大全：好用的免費工具 | Worlds Best Free Tools',

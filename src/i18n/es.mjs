@@ -7,7 +7,7 @@ const ui={
  nav_calc:'Calculadoras',nav_image:'Imagen',nav_pdf:'PDF',nav_qr:'QR',nav_blog:'Blog',nav_dl:'Descargas',cat_title:'{n}: herramientas gratis online',cat_desc:'{n}: herramientas gratis online que funcionan en tu navegador. Sin registro y sin marca de agua.',search_ph:'Buscar herramienta…',nav_all:'Todas las herramientas',pop_h:'Herramientas gratis populares',cats_h:'Categorías',
  about:'Quiénes somos',contact:'Contacto',privacy:'Política de privacidad',terms:'Términos y condiciones',
  footer:'Herramientas online gratuitas que funcionan en tu navegador. Puedes enlazar cualquier herramienta desde tu sitio.',
- home:'Inicio',about_h:'',about_fmt:'Sobre: {n}',how_h:'Cómo se usa',tips_h:'Consejos',faq_h:'Preguntas frecuentes',
+ home:'Inicio',about_h:'',about_fmt:'Sobre: {n}',how_h:'Cómo se usa',tips_h:'Consejos',faq_h:'Preguntas frecuentes',related_h:'Herramientas relacionadas',
  english:'Read this page in English',english_note:'Los botones y campos de la herramienta están por ahora en inglés; la explicación está en español.',
  more_en:'El resto de herramientas está disponible en inglés: ver todas',
  home_title:'Herramientas Gratis Online: las Mejores | Worlds Best Free Tools',

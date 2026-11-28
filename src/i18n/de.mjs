@@ -5,7 +5,7 @@ const ui={
  cat_title:'{n}: kostenlose Online-Tools',cat_desc:'{n}: kostenlose Online-Tools, die direkt in Ihrem Browser laufen. Ohne Anmeldung und ohne Wasserzeichen.',
  about:'Über uns',contact:'Kontakt',privacy:'Datenschutz',terms:'Nutzungsbedingungen',
  footer:'Kostenlose Online-Tools, die in Ihrem Browser laufen. Sie dürfen jedes Tool frei verlinken.',
- home:'Startseite',about_h:'',about_fmt:'Über: {n}',how_h:'So geht es',tips_h:'Tipps',faq_h:'Häufige Fragen',
+ home:'Startseite',about_h:'',about_fmt:'Über: {n}',how_h:'So geht es',tips_h:'Tipps',faq_h:'Häufige Fragen',related_h:'Ähnliche Tools',
  english:'Diese Seite auf Englisch lesen',english_note:'Schaltflächen und Felder im Tool sind noch englisch; die Erklärung ist auf Deutsch.',
  more_en:'Weitere Tools gibt es auf Englisch: alle anzeigen',
  home_title:'Kostenlose Online-Tools: die besten Tools | Worlds Best Free Tools',

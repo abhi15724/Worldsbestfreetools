@@ -7,7 +7,7 @@ const ui={
  nav_calc:'Kalkulator',nav_image:'Gambar',nav_pdf:'PDF',nav_qr:'QR',nav_blog:'Blog',nav_dl:'Unduh',cat_title:'{n}: alat online gratis',cat_desc:'{n}: alat online gratis yang berjalan di browser Anda. Tanpa daftar dan tanpa watermark.',search_ph:'Cari alat…',nav_all:'Semua alat',pop_h:'Alat gratis populer',cats_h:'Kategori',
  about:'Tentang kami',contact:'Kontak',privacy:'Kebijakan privasi',terms:'Syarat dan ketentuan',
  footer:'Alat online gratis yang berjalan di browser Anda. Anda bebas menautkan alat mana pun dari situs Anda.',
- home:'Beranda',about_h:'',about_fmt:'Tentang: {n}',how_h:'Cara menggunakan',tips_h:'Tips',faq_h:'Pertanyaan yang sering diajukan',
+ home:'Beranda',about_h:'',about_fmt:'Tentang: {n}',how_h:'Cara menggunakan',tips_h:'Tips',faq_h:'Pertanyaan yang sering diajukan',related_h:'Alat terkait',
  english:'Baca halaman ini dalam bahasa Inggris',english_note:'Tombol dan kolom pada alat ini masih berbahasa Inggris; penjelasannya dalam bahasa Indonesia.',
  more_en:'Alat lainnya tersedia dalam bahasa Inggris: lihat semua',
  home_title:'Alat Online Gratis: Tools Terbaik Tanpa Daftar | Worlds Best Free Tools',

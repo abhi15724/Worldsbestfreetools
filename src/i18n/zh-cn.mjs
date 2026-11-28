@@ -5,7 +5,7 @@ const ui={
  cat_title:'{n}：免费在线工具',cat_desc:'{n}：在浏览器中运行的免费在线工具。无需注册，无水印。',
  about:'关于我们',contact:'联系我们',privacy:'隐私政策',terms:'使用条款',
  footer:'在浏览器中运行的免费在线工具。欢迎自由链接任何工具。',
- home:'首页',about_h:'',about_fmt:'关于：{n}',how_h:'使用方法',tips_h:'小贴士',faq_h:'常见问题',
+ home:'首页',about_h:'',about_fmt:'关于：{n}',how_h:'使用方法',tips_h:'小贴士',faq_h:'常见问题',related_h:'相关工具',
  english:'阅读此页面的英文版',english_note:'工具内的按钮和输入框暂时为英文，说明为中文。',
  more_en:'其他工具提供英文版：查看全部',
  home_title:'免费在线工具大全：最好用的免费工具 | Worlds Best Free Tools',
