@@ -9,6 +9,7 @@ const N=live.length;const NR=Math.floor(N/10)*10;
 const popular=POPULAR.map(s=>live.find(t=>t.slug===s)).filter(Boolean);
 const groups=cats.map(c=>({c,items:live.filter(t=>t.cat===c.slug)})).filter(g=>g.items.length);
 const faq=[
+['Is it Worlds Best Free Tools or World\'s Best Free Tools?','Both spellings mean the same website, worldsbestfreetools.online. The web address has no apostrophe, so it is usually written Worlds Best Free Tools.'],
 ['What is Worlds Best Free Tools?',`Worlds Best Free Tools (also written worlds-best-free-tools or WorldsBestFreeTools) is a collection of ${N} best free online tools: loan, SIP, GST and tax calculators, image and PDF tools, QR code generators, unit converters, fancy text fonts, video link and file download tools and more.`],
 ['Which are the best free online tools here?','Popular free tools include the EMI calculator, SIP calculator, image compressor, merge PDF, image to PDF, PDF to Word, background remover, QR code generator, age calculator and password generator. All are free with no signup.'],
 ['Are the tools really free?','Yes. Every tool is free to use, with no signup, no watermark and no hidden limits.'],
@@ -25,9 +26,9 @@ const ld=[
 {'@type':'ItemList',name:'Free online tools',numberOfItems:N,itemListElement:live.map((t,i)=>({'@type':'ListItem',position:i+1,name:t.name,url:`${SITE}/${t.slug}/`}))},
 {'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}];
 ---
-<Base md="/md/index.md" title={`Worlds Best Free Tools – ${NR}+ Free Online Tools & Utilities`} desc={`Discover ${NR}+ free online tools for PDF, images, calculators, text, SEO and more. Fast online utilities. No signup required where supported.`} ld={ld} keywords={HOMEKW} alts={homeAlts()}>
-<div class="hh"><p class="tagline" style="margin:0 0 6px;font-weight:700;color:var(--acc);letter-spacing:.02em">Free Tools. Unlimited Possibilities.</p><h1>Free Online Tools for Everyone – {NR}+ Powerful Utilities</h1>
-<p class="lead">Worlds Best Free Tools is a collection of {N} free tools: calculators, converters, PDF, image, QR, video link and file download tools. No signup or watermark. Most tools run privately in your browser, so your files and text stay on your device.</p>
+<Base md="/md/index.md" title={`Worlds Best Free Tools – ${NR}+ Best Free Online Tools`} desc={`Worlds Best Free Tools: ${NR}+ best free online tools for PDF, images, calculators and QR codes. Free, no signup, and most run privately in your browser.`} ld={ld} keywords={HOMEKW} alts={homeAlts()}>
+<div class="hh"><p class="tagline" style="margin:0 0 6px;font-weight:700;color:var(--acc);letter-spacing:.02em">Free Tools. Unlimited Possibilities.</p><h1>Worlds Best Free Tools: {NR}+ Free Online Tools, No Signup</h1>
+<p class="lead">Worlds Best Free Tools (also written World's Best Free Tools) is a collection of {N} free online tools: calculators, converters, PDF, image, QR, video link and file download tools. No signup or watermark. Most tools run privately in your browser, so your files and text stay on your device.</p>
 <ul class="trust"><li>Free to use</li><li>No signup needed</li><li>Most tools run in your browser</li><li>Works on phone and desktop</li></ul></div>
 <input class="search" id="q" type="search" placeholder="Search free tools, e.g. EMI calculator, merge PDF" aria-label="Search tools" autocomplete="off">
 <div class="chips" id="chips">{groups.slice(0,10).map(g=><a href={`/category/${g.c.path}/`}>{g.c.name}</a>)}</div>
@@ -40,6 +41,7 @@ const ld=[
 <p id="none" hidden>No tool found. Try another word, for example "pdf", "loan" or "qr".</p>
 <section><h2>Why use these free online tools?</h2>
 <div class="cards3"><div><h3>Free, really</h3><p>No signup, no watermark, no daily limit. Use any of the best free tools as often as you like.</p></div><div><h3>Private by design</h3><p>Files and numbers are processed in your browser and stay on your device in most tools.</p></div><div><h3>Fast on any device</h3><p>Light pages that load quickly and work on phones, tablets and desktops, in several languages.</p></div></div></section>
+<section style="margin-top:32px"><h2>About Worlds Best Free Tools</h2><p>Worlds Best Free Tools, at worldsbestfreetools.online, is a free website of online tools for everyday jobs: merging and compressing PDFs, shrinking images, calculating loans and GST, making QR codes and more. Looking for the best free tools online? See our <a href="/best-free-tools/">best free tools: top picks by task</a>, or browse <a href="/category/pdf-tools/">PDF tools</a>, <a href="/category/image-tools/">image tools</a> and <a href="/category/finance-tools/">finance calculators</a>.</p></section>
 <section style="margin-top:32px"><h2>Frequently asked questions</h2>{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
 </Base>
 <script>

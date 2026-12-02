@@ -1,0 +1,32 @@
+---
+import Page from '../layouts/Page.astro';
+import {live,SITE} from '../data/tools.mjs';
+const G=[
+['Best free PDF tools','Merge, split, shrink and convert PDFs in your browser. Merge keeps text selectable; compress turns pages into images to cut size.',[['merge-pdf','Join several PDFs into one, keeping text searchable'],['split-pdf','Pull pages out of a PDF'],['compress-pdf','Shrink a PDF for upload limits (text becomes an image)'],['pdf-to-word','Extract text from a PDF into an editable .docx'],['image-to-pdf','Turn photos and scans into one PDF']]],
+['Best free image tools','Shrink photos for forms and websites, convert formats and clear plain backgrounds, all on your device.',[['compress-image','Get a photo down to about 200 KB'],['resize-image','Change an image size in pixels'],['remove-background','Remove plain-colour backgrounds (not AI)'],['jpg-to-png','Convert JPG to PNG'],['png-to-jpg','Convert PNG to JPG']]],
+['Best free calculators and converters','Everyday money, date and health calculators with the working shown.',[['emi-calculator','Monthly loan instalment and total interest'],['sip-calculator','Estimate mutual fund SIP growth'],['gst-calculator','Add or remove GST'],['percentage-calculator','Percentages, increase and decrease'],['age-calculator','Exact age in years, months and days'],['bmi-calculator','Body mass index'],['currency-converter','Convert currencies (needs internet for live rates)']]],
+['Best free text and writing tools','Count, convert and style text without installing anything.',[['word-counter','Words, characters, sentences and reading time'],['case-converter','Change text case'],['fancy-text-generator','Stylish text for bios and posts']]],
+['Best free security, QR and barcode tools','Make strong passwords and scannable codes that never expire.',[['password-generator','Random passwords from 8 to 128 characters'],['qr-code-generator','Static QR codes as PNG'],['barcode-generator','Barcodes for products and labels']]],
+['Best free download and developer tools','Save files from direct links you are allowed to download, and tidy code.',[['video-link-downloader','Save a video from a direct link (not YouTube or Instagram)'],['file-downloader-from-url','Save a file from a direct URL'],['json-formatter','Format and validate JSON']]],
+['Just for fun','Unofficial fan tools, not affiliated with Rockstar Games.',[['gta-6-quiz','A 10-question GTA 6 quiz']]]
+];
+const groups=G.map(([h,p,items])=>({h,p,items:items.map(([s,b])=>({t:live.find(x=>x.slug===s),b})).filter(x=>x.t)})).filter(g=>g.items.length);
+const N=live.length;
+const faq=[
+['What are the best free tools online?',`That depends on the job. For PDFs, merge, split and compress are the most used. For images, compress, resize and background removal. For money, the EMI, SIP and GST calculators. Worlds Best Free Tools has ${N} free tools in one place, with no signup and no watermark.`],
+['Are these online free tools really free?','Yes. There is no signup, no watermark and no paywall. Most tools run in your browser, so files stay on your device.'],
+['Is it Worlds Best Free Tools or World\'s Best Free Tools?','Both spellings mean the same website, worldsbestfreetools.online. The name is written without the apostrophe in the web address.']];
+const ld=[
+{'@type':'CollectionPage',name:'Best free tools online',url:SITE+'/best-free-tools/',description:`Curated best free online tools from Worlds Best Free Tools: PDF, image, calculator, text, QR and download tools.`,isPartOf:{'@type':'WebSite',name:'Worlds Best Free Tools',url:SITE+'/'}},
+{'@type':'ItemList',name:'Best free tools',itemListElement:groups.flatMap(g=>g.items).map((x,i)=>({'@type':'ListItem',position:i+1,name:x.t.name,url:`${SITE}/${x.t.slug}/`}))},
+{'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
+{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:SITE+'/'},{'@type':'ListItem',position:2,name:'Best free tools',item:SITE+'/best-free-tools/'}]}];
+---
+<Page title="Best Free Tools Online: Top Picks by Worlds Best Free Tools" desc="The best free online tools for PDF, images, calculators, text and QR codes: curated picks from Worlds Best Free Tools. No signup, no watermark, runs in your browser." path="/best-free-tools/" ld={ld}>
+<p class="crumbs"><a href="/">Home</a> / Best free tools</p>
+<h1>Best Free Tools Online: Top Picks</h1>
+<p class="lead">A curated list of the most useful free online tools on Worlds Best Free Tools, grouped by what you want to do. Every tool is free, needs no signup and adds no watermark. Updated December 2026.</p>
+{groups.map(g=><section><h2>{g.h}</h2><p>{g.p}</p><ul>{g.items.map(x=><li><a href={`/${x.t.slug}/`}><b>{x.t.name}</b></a>: {x.b}</li>)}</ul></section>)}
+<p>Want everything? See <a href="/all-tools/">all {N} free tools</a> or browse by <a href="/">category on the home page</a>.</p>
+<section><h2>Frequently asked questions</h2>{faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</section>
+</Page>
