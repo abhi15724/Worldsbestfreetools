@@ -1,8 +1,9 @@
 ---
 import Page from '../layouts/Page.astro';
 import {cats,live,tools,SITE} from '../data/tools.mjs';
+import {OWNER,SAME_AS} from '../data/site.mjs';
 const by=cats.map(c=>({...c,n:live.filter(t=>t.cat===c.slug).length})).filter(c=>c.n>0);
-const ld=[{'@type':'AboutPage',name:'About WorldsBestFreeTools',url:SITE+'/about-us/',mainEntity:{'@type':'Organization',name:'WorldsBestFreeTools',url:SITE+'/'}}];
+const ld=[{'@type':'AboutPage',name:'About WorldsBestFreeTools',url:SITE+'/about-us/',mainEntity:{'@type':'Organization',name:'WorldsBestFreeTools',url:SITE+'/',founder:{'@type':'Person',name:OWNER.name},...(OWNER.email?{email:OWNER.email}:{}),...(SAME_AS.length?{sameAs:SAME_AS}:{})}}];
 ---
 <Page title="About Us | WorldsBestFreeTools" desc="WorldsBestFreeTools offers free online calculators, converters, image, PDF and QR tools that run in your browser with no signup. Learn who we are and how we work." path="/about-us/" ld={ld}>
 <h1>About Worlds Best Free Tools</h1>
@@ -43,6 +44,9 @@ const ld=[{'@type':'AboutPage',name:'About WorldsBestFreeTools',url:SITE+'/about
 <li>Rules that change over time, such as income tax slabs, are labelled with the year they apply to so you can tell if something looks out of date.</li>
 <li>We read every message sent through our <a href="/contact-us/">Contact Us</a> page. If you report a wrong result, we investigate and fix it.</li>
 </ul>
+
+<h2>Who runs this site</h2>
+<p>WorldsBestFreeTools is built and maintained by {OWNER.name}, a {OWNER.role} based in {OWNER.place} (<a href={SAME_AS[0]} rel="me noopener" target="_blank">LinkedIn</a>).{OWNER.email&&<> You can reach us at <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.</>} Questions, corrections or bug reports are welcome through the <a href="/contact-us/">contact form</a>. Every tool is written and tested in-house; the site has no outside investors and no paid placement.</p>
 
 <h2>How the site is run</h2>
 <p>WorldsBestFreeTools is an independent project. The tools are free to use. Running a website has costs, so we may in future add clearly labelled advertising or sponsorship. If we do, we will keep it away from tool results, never sell your personal data, and update our Privacy Policy before the change takes effect.</p>
