@@ -83,6 +83,15 @@
      "value": "noindex"
     }
    ]
+  },
+  {
+   "source": "/blog/rss.xml",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
   }
  ],
  "redirects": [
@@ -95,6 +104,31 @@
     }
    ],
    "destination": "https://worldsbestfreetools.online/$1",
+   "permanent": true
+  },
+  {
+   "source": "/blog/how-to-play-gta6-2027/",
+   "destination": "/blog/how-to-play-gta-6-december-2026/",
+   "permanent": true
+  },
+  {
+   "source": "/blog/5-best-ai-tools-2027/",
+   "destination": "/blog/5-best-ai-tools-december-2026/",
+   "permanent": true
+  },
+  {
+   "source": "/blog/best-free-online-tools-2026&2027/",
+   "destination": "/blog/best-free-online-tools-december-2026/",
+   "permanent": true
+  },
+  {
+   "source": "/blog/best-free-online-tools-2026%262027/",
+   "destination": "/blog/best-free-online-tools-december-2026/",
+   "permanent": true
+  },
+  {
+   "source": "/blog/5-best-free-pdf-tools-2027/",
+   "destination": "/blog/5-best-free-pdf-tools-december-2026/",
    "permanent": true
   },
   {

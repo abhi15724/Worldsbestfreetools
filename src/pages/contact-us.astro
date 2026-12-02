@@ -1,6 +1,7 @@
 ---
 import Page from '../layouts/Page.astro';
 import {SITE} from '../data/tools.mjs';
+import {OWNER} from '../data/site.mjs';
 const ld=[{'@type':'ContactPage',name:'Contact WorldsBestFreeTools',url:SITE+'/contact-us/'}];
 ---
 <Page title="Contact Us | WorldsBestFreeTools" desc="Contact WorldsBestFreeTools: report a problem, suggest a new free tool or send feedback. Fill in your name, email and message and we will reply." path="/contact-us/" ld={ld}>
@@ -15,6 +16,9 @@ const ld=[{'@type':'ContactPage',name:'Contact WorldsBestFreeTools',url:SITE+'/c
 <button type="submit" id="send">Send message</button>
 <div class="out" id="status" role="status" aria-live="polite" hidden></div>
 </form>
+
+<h2>Who you are writing to</h2>
+<p>Messages go to {OWNER.name}, who runs WorldsBestFreeTools from {OWNER.place}.{OWNER.email&&<> Email: <a href={`mailto:${OWNER.email}`}>{OWNER.email}</a>.</>}</p>
 
 <h2>Before you write</h2>
 <ul>
