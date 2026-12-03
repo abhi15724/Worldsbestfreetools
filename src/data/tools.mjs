@@ -1,4 +1,5 @@
 import {KW} from './keywords.mjs';
+import {BOOST} from './query-boost.mjs';
 import {MICRO} from './micro-defs.mjs';
 // cat|slug|Name|engine|param  -> engine set = LIVE (gets a page + sitemap entry). Empty engine = planned (no page yet, avoids thin content).
 const C=`pdf|PDF Tools
@@ -140,11 +141,17 @@ export const tools=[...T.split('\n').map(l=>{const[cat,slug,name,engine='',p='']
 for(const t of tools)if(t.micro&&!KW[t.slug]){const l=t.name.toLowerCase();KW[t.slug]={a:[l,l+' online','free '+l],x:[l+' online free',l+' without signup','how to use a '+l,'best '+l,l+' on mobile']}}
 export const live=tools.filter(t=>t.live);
 export const SITE='https://worldsbestfreetools.online';
-export function seo(t){const n=t.name,l=n.toLowerCase();const k=KW[t.slug]||{a:[l],x:[]};
+function seoBase(t){const n=t.name,l=n.toLowerCase();const k=KW[t.slug]||{a:[l],x:[]};
 const al=k.a.filter(a=>a!==l);let desc;if(t.blurb)desc=t.blurb.length<=160?t.blurb:t.blurb.slice(0,157).replace(/\s+\S*$/,'')+'…';else for(let i=al.length;i>=0;i--){desc=`Free ${l} online${i?': '+al.slice(0,i).join(', '):''}. No signup, fast, and your data stays in your browser. Worlds Best Free Tools.`;if(desc.length<=160)break}
 return{
-title:`${n} – Free Online, No Signup`,
+title:fitTitle(n),
 desc,
 keywords:[...new Set([...k.a,...k.x.slice(0,6),'worlds best free tools'])].slice(0,10),
 queries:k.x.length?k.x.slice(0,8):[`${l} online free`,`${l} without signup`,`best ${l}`,`how to use a ${l}`,`${l} on mobile`],
 faq:[[`Is this ${l} free?`,`Yes. The ${l} is 100% free with no limits, watermarks or hidden charges.`],[`Do I need to sign up?`,`No account is needed. Open the page and use it right away.`],[`Is my data safe?`,`Everything runs inside your browser. Your files and inputs are never uploaded to our servers.`],[`Does it work on my phone?`,`Yes. The tool is responsive and works in any modern mobile or desktop browser.`]]}}
+
+// Merge Search Console driven boosts (titles, descriptions, real queries, answer-style FAQs) in front of the generic defaults.
+export function seo(t){const s=seoBase(t),b=BOOST[t.slug];if(!b)return s;const u=a=>[...new Set(a)];return{...s,title:b.title||s.title,desc:b.desc||s.desc,keywords:u([...(b.kw||[]),...s.keywords]).slice(0,12),queries:u([...(b.kw||[]),...s.queries]).slice(0,10),faq:[...(b.faq||[]),...s.faq]}}
+
+// Keep titles within about 60 characters so Google does not cut them off: use the longest suffix that fits.
+function fitTitle(n){for(const suf of [' – Free Online, No Signup',' – Free Online',' – Free']){const t=n+suf;if(t.length<=60)return t}return n}

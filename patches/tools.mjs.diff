@@ -1,0 +1,18 @@
+--- /home/claude/tools.pre2	2026-12-03 02:01:24.249645337 +0000
++++ src/data/tools.mjs	2026-12-03 02:01:24.261395506 +0000
+@@ -144,7 +144,7 @@
+ function seoBase(t){const n=t.name,l=n.toLowerCase();const k=KW[t.slug]||{a:[l],x:[]};
+ const al=k.a.filter(a=>a!==l);let desc;if(t.blurb)desc=t.blurb.length<=160?t.blurb:t.blurb.slice(0,157).replace(/\s+\S*$/,'')+'…';else for(let i=al.length;i>=0;i--){desc=`Free ${l} online${i?': '+al.slice(0,i).join(', '):''}. No signup, fast, and your data stays in your browser. Worlds Best Free Tools.`;if(desc.length<=160)break}
+ return{
+-title:`${n} – Free Online, No Signup`,
++title:fitTitle(n),
+ desc,
+ keywords:[...new Set([...k.a,...k.x.slice(0,6),'worlds best free tools'])].slice(0,10),
+ queries:k.x.length?k.x.slice(0,8):[`${l} online free`,`${l} without signup`,`best ${l}`,`how to use a ${l}`,`${l} on mobile`],
+@@ -152,3 +152,6 @@
+ 
+ // Merge Search Console driven boosts (titles, descriptions, real queries, answer-style FAQs) in front of the generic defaults.
+ export function seo(t){const s=seoBase(t),b=BOOST[t.slug];if(!b)return s;const u=a=>[...new Set(a)];return{...s,title:b.title||s.title,desc:b.desc||s.desc,keywords:u([...(b.kw||[]),...s.keywords]).slice(0,12),queries:u([...(b.kw||[]),...s.queries]).slice(0,10),faq:[...(b.faq||[]),...s.faq]}}
++
++// Keep titles within about 60 characters so Google does not cut them off: use the longest suffix that fits.
++function fitTitle(n){for(const suf of [' – Free Online, No Signup',' – Free Online',' – Free']){const t=n+suf;if(t.length<=60)return t}return n}

@@ -5,12 +5,13 @@ import {API_OF} from '../lib/agents.mjs';
 import {postFor} from '../lib/blog.mjs';
 import {iconFor} from '../lib/icons.mjs';
 import {CONTENT} from '../data/tool-content.mjs';
+import {AUTHOR,authorLd,UPDATED,REVIEWED,SOURCES,fmtDate} from '../data/site-info.mjs';
 import {LANGS,altsFor} from '../i18n/index.mjs';
 import {TOOLS,schemaOf} from '../../api/_calc.js';
 export async function getStaticPaths(){const {live}=await import('../data/tools.mjs');return live.map(x=>({params:{slug:x.slug},props:{t:x}}))}
 const {t}=Astro.props;const guide=postFor(t.slug);const C=CONTENT[t.slug];const s=seo(t);const cat=cats.find(c=>c.slug===t.cat);
 const rel=live.filter(x=>x.cat===t.cat&&x.slug!==t.slug).slice(0,6);const url=`${SITE}/${t.slug}/`;
-const ld=[{'@type':'WebApplication',name:t.name,url,description:s.desc,keywords:s.keywords.join(', '),inLanguage:'en',applicationCategory:'UtilitiesApplication',operatingSystem:'Any',browserRequirements:'Requires JavaScript',isAccessibleForFree:true,publisher:{'@type':'Organization',name:'Worlds Best Free Tools',url:SITE+'/'},isPartOf:{'@type':'WebSite',name:'Worlds Best Free Tools',url:SITE+'/'},offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},
+const ld=[{'@type':'WebApplication',name:t.name,url,description:s.desc,keywords:s.keywords.join(', '),inLanguage:'en',author:authorLd(),dateModified:UPDATED,applicationCategory:'UtilitiesApplication',operatingSystem:'Any',browserRequirements:'Requires JavaScript',isAccessibleForFree:true,publisher:{'@type':'Organization',name:'Worlds Best Free Tools',url:SITE+'/'},isPartOf:{'@type':'WebSite',name:'Worlds Best Free Tools',url:SITE+'/'},offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}},
 ...(C?[{'@type':'HowTo',name:`How to use the ${t.name.toLowerCase()}`,totalTime:'PT1M',step:C.s.map((x,i)=>({'@type':'HowToStep',position:i+1,name:`Step ${i+1}`,text:x}))}]:[]),
 {'@type':'FAQPage',mainEntity:s.faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
 {'@type':'BreadcrumbList',itemListElement:[['Home',SITE+'/'],[cat.name,`${SITE}/category/${cat.path}/`],[t.name,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}];
@@ -20,6 +21,7 @@ const link=`<a href="${url}">${t.name} - Worlds Best Free Tools</a>`;
 <Base md={`/md/${t.slug}.md`} title={s.title} desc={s.desc} path={`/${t.slug}/`} ld={ld} keywords={s.keywords} alts={altsFor(t.slug)}>
 <p class="crumbs"><a href="/">Home</a> / <a href={`/category/${cat.path}/`}>{cat.name}</a> / {t.name}</p>
 <div class="hero"><Fragment set:html={iconFor(t,'big')}/><h1>{t.name}</h1><p class="lead">{s.desc}</p></div>
+<p style="text-align:center;font-size:.85rem;color:#5b6270;margin:-6px 0 14px">Created by <a href="/about-us/">{AUTHOR.name}</a> · Last updated {fmtDate(UPDATED)}{REVIEWED[t.slug]&&` · Rules last reviewed ${fmtDate(REVIEWED[t.slug])}`}</p>
 {altsFor(t.slug).length>0&&<p style="text-align:center"><small>Also available in: {altsFor(t.slug).filter(a=>a.lang!=='en').map((a,n)=><>{n>0?' · ':''}<a href={a.url} hreflang={a.lang} lang={a.lang}>{a.name}</a></>)}</small></p>}
 <section class="tool" id="tool" data-engine={t.engine} data-p={t.p} aria-label={t.name}><noscript>Please enable JavaScript to use this tool.</noscript><p class="tool-loading">Loading tool…</p></section>
 {guide&&<p class="lead" style="font-size:1rem">Want to understand the result? Read our guide: <a href={`/blog/${guide.slug}/`}>{guide.title}</a>.</p>}
@@ -30,6 +32,7 @@ const link=`<a href="${url}">${t.name} - Worlds Best Free Tools</a>`;
 <h2>Who uses the {t.name.toLowerCase()}?</h2><p>{C.u}</p>
 {C.y&&<><h2>Example and troubleshooting</h2><p>{C.y}</p></>}
 <h2>Accuracy, limits and privacy</h2><p>{C.n}</p>{C.x&&<p>{C.x}</p>}
+{SOURCES[t.slug]&&<><h2>Official sources</h2><p>Rates, limits and rules in this area change. This tool gives an estimate, so confirm the figures that apply to you with the official source:</p><ul>{SOURCES[t.slug].map(([l,u])=><li><a href={u} rel="noopener">{l}</a></li>)}</ul></>}
 </>:<>
 <h2>How to use the {t.name.toLowerCase()}</h2>
 <ol><li>Enter your values or choose your file above.</li><li>See the result instantly, right in your browser.</li><li>Copy or download the result.</li></ol></>}
