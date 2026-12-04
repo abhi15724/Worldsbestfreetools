@@ -352,6 +352,226 @@
    "permanent": true
   },
   {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/pdf/",
+   "destination": "/:lang/category/pdf-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/pdf",
+   "destination": "/:lang/category/pdf-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/image/",
+   "destination": "/:lang/category/image-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/image",
+   "destination": "/:lang/category/image-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/download/",
+   "destination": "/:lang/category/video-download-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/download",
+   "destination": "/:lang/category/video-download-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/finance/",
+   "destination": "/:lang/category/finance-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/finance",
+   "destination": "/:lang/category/finance-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/business/",
+   "destination": "/:lang/category/business-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/business",
+   "destination": "/:lang/category/business-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/everyday/",
+   "destination": "/:lang/category/everyday-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/everyday",
+   "destination": "/:lang/category/everyday-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/student/",
+   "destination": "/:lang/category/student-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/student",
+   "destination": "/:lang/category/student-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/units/",
+   "destination": "/:lang/category/measurement-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/units",
+   "destination": "/:lang/category/measurement-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/text/",
+   "destination": "/:lang/category/text-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/text",
+   "destination": "/:lang/category/text-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/fonts/",
+   "destination": "/:lang/category/font-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/fonts",
+   "destination": "/:lang/category/font-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/qr/",
+   "destination": "/:lang/category/qr-code-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/qr",
+   "destination": "/:lang/category/qr-code-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/india/",
+   "destination": "/:lang/category/indian-language-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/india",
+   "destination": "/:lang/category/indian-language-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/threed/",
+   "destination": "/:lang/category/3d-image-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/threed",
+   "destination": "/:lang/category/3d-image-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/dev/",
+   "destination": "/:lang/category/developer-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/dev",
+   "destination": "/:lang/category/developer-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/seo/",
+   "destination": "/:lang/category/seo-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/seo",
+   "destination": "/:lang/category/seo-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/social/",
+   "destination": "/:lang/category/social-media-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/social",
+   "destination": "/:lang/category/social-media-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/design/",
+   "destination": "/:lang/category/design-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/design",
+   "destination": "/:lang/category/design-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/health/",
+   "destination": "/:lang/category/health-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/health",
+   "destination": "/:lang/category/health-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/datetime/",
+   "destination": "/:lang/category/date-time-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/datetime",
+   "destination": "/:lang/category/date-time-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/media/",
+   "destination": "/:lang/category/video-audio-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/media",
+   "destination": "/:lang/category/video-audio-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/security/",
+   "destination": "/:lang/category/security-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/security",
+   "destination": "/:lang/category/security-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/fun/",
+   "destination": "/:lang/category/game-tools/",
+   "permanent": true
+  },
+  {
+   "source": "/:lang(es|hi|pt-br|id|ar|de|ja|zh-cn|zh-tw|ru)/category/fun",
+   "destination": "/:lang/category/game-tools/",
+   "permanent": true
+  },
+  {
    "source": "/en",
    "destination": "/",
    "permanent": true

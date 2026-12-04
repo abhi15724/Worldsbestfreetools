@@ -8,3 +8,7 @@
 6. src/i18n/*.mjs (10 files) - added related_h (the localized "Related tools" heading).
 
 Measured on a local build: translated tool pages grew (Hindi median 222 -> 359 words, Spanish 196 -> 318, Portuguese 150 -> 255, Indonesian 136 -> 225, Arabic 123 -> 209, German 140 -> 229, Russian 130 -> 215), median inbound internal links 7 -> 13, 0 canonical mismatches, 0 invalid JSON-LD, 0 orphan pages, sitemap still 1,130 URLs.
+
+## 2026-12-04 (Search Console "Alternative page with proper canonical tag")
+1. src/pages/index.astro - removed the WebSite SearchAction (Google crawled the literal /?q={search_term_string} URL; sitelinks search box is retired).
+2. vercel.json - added 44 redirects so /<lang>/category/<short>/ (es, hi, pt-br, id, ar, de, ja, zh-cn, zh-tw, ru) 301s to /<lang>/category/<name>-tools/. English short-category and www redirects were already present.
