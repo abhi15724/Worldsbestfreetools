@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "test": "node --test scripts/test-sentences.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "articles:todo": "node scripts/missing-articles.mjs",

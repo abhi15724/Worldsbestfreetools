@@ -1,0 +1,4453 @@
+{
+ "JSON": [
+  "json",
+  "micro"
+ ],
+ "km/h": [
+  "games",
+  "micro"
+ ],
+ "\"photosynthesis\",\"how plants make food from light\" \"mitosis\",\"cell division\"": [
+  "micro"
+ ],
+ "# Hello This is **bold**, *italic* and `code`. - One - Two [A link](https://example.com)": [
+  "micro"
+ ],
+ "# Title Hello **world** and [a link](https://example.com). - One - Two": [
+  "micro"
+ ],
+ "#C8301A": [
+  "color"
+ ],
+ "#results": [
+  "micro"
+ ],
+ "(0.0 weeks, about 0.0 months)": [
+  "datediff"
+ ],
+ "(hidden)": [
+  "micro"
+ ],
+ "(normal). General guide only, not medical advice.": [
+  "bmi"
+ ],
+ "(possible typo in the domain)": [
+  "micro"
+ ],
+ "(₹8,125 per month)": [
+  "tax"
+ ],
+ "+6 dB": [
+  "micro"
+ ],
+ "- Guide - Setup - Install - Usage": [
+  "micro"
+ ],
+ "-0.57 h": [
+  "micro"
+ ],
+ "-9 min": [
+  "micro"
+ ],
+ ".gm{user-select:none;-webkit-user-select:none}.rt{min-height:240px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;font-weight:700;font-size:clamp(1.3rem,4vw,2rem);cursor:pointer;padding:16px;touch-action:manipulation;outline-offset:3px}.rt small{font-size:.95rem;font-weight:500;opacity:.9;margin-top:8px}.wg{display:grid;gap:6px;max-width:320px;margin:12px auto}.wr{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.wt{aspect-ratio:1;display:grid;place-items:center;border:2px solid #cfd3da;border-radius:8px;font-size:clamp(1.4rem,6vw,2rem);font-weight:800;text-transform:uppercase;background:#fff;color:#14171f}.wt.g{background:#2e9e5b;border-color:#2e9e5b;color:#fff}.wt.y{background:#c9a227;border-color:#c9a227;color:#fff}.wt.x{background:#6b7280;border-color:#6b7280;color:#fff}.wt.f{border-color:#6b7280}.kb{max-width:520px;margin:10px auto;display:grid;gap:6px}.kr{display:flex;gap:4px;justify-content:center}.gm .kk{flex:1;max-width:44px;min-height:48px;border:0;border-radius:8px;background:#e5e7eb;color:#14171f;font-weight:700;font-size:.95rem;cursor:pointer;text-transform:uppercase;padding:0;margin:0!important;width:auto!important}.gm .kk.w{max-width:70px;flex:1.6}.gm .kk.g{background:#2e9e5b;color:#fff}.gm .kk.y{background:#c9a227;color:#fff}.gm .kk.x{background:#6b7280;color:#fff}.sp{font-size:clamp(3rem,16vw,6rem);font-weight:800;line-height:1;text-align:center;margin:10px 0}.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:12px 0;text-align:center}.st div{background:#f3f4f7;border-radius:10px;padding:10px}.st b{display:block;font-size:1.25rem}.gm .qo{display:block;width:100%!important;text-align:start;background:#fff;color:#14171f;border:2px solid #d6d9df;margin:8px 0!important;padding:12px 14px;border-radius:10px;font-weight:600;cursor:pointer;line-height:1.4}.gm .qo:hover{border-color:#7c3aed}.gm .qo.ok{background:#2e9e5b;border-color:#2e9e5b;color:#fff}.gm .qo.no{background:#c53030;border-color:#c53030;color:#fff}.qn{color:#566070;margin:0 0 6px;font-weight:600}.qq{margin:0 0 10px;font-size:1.2rem;line-height:1.35;text-align:start}.qf{margin:10px 0;font-weight:600;text-align:start}": [
+  "games"
+ ],
+ ".pdf": [
+  "micro"
+ ],
+ ".psd": [
+  "micro"
+ ],
+ "/admin/": [
+  "robotstxt"
+ ],
+ "/blog/": [
+  "micro"
+ ],
+ "/old-a/, /new-a/, 301 /old-b/, /old-a/, 301 /same/, /same/, 301 /old-a/, /x/, 301": [
+  "micro"
+ ],
+ "/pricing/": [
+  "micro"
+ ],
+ "/search/": [
+  "micro"
+ ],
+ "0 cm": [
+  "ruler"
+ ],
+ "0 days": [
+  "datediff"
+ ],
+ "0 in": [
+  "rulerin"
+ ],
+ "0.00 km": [
+  "games"
+ ],
+ "0.1 min": [
+  "micro"
+ ],
+ "0.1001 mol": [
+  "micro"
+ ],
+ "0.2002 mol/L": [
+  "micro"
+ ],
+ "0.5 / 16.3 mm": [
+  "micro"
+ ],
+ "0:00 Intro 1:20 Setup 4:05 Main steps 9:40 Wrap up": [
+  "micro"
+ ],
+ "0:00 Intro and news 5:00 Interview 17:30 Q and A 25:45 Outro": [
+  "micro"
+ ],
+ "0:36 (36 s)": [
+  "micro"
+ ],
+ "1 C": [
+  "unit"
+ ],
+ "1 Guide 1.1 Setup 1.1.1 Install 1.2 Usage": [
+  "micro"
+ ],
+ "1 bedroom": [
+  "micro"
+ ],
+ "1 cm": [
+  "ruler"
+ ],
+ "1 in": [
+  "rulerin"
+ ],
+ "1 kg": [
+  "unit"
+ ],
+ "1 km": [
+  "micro"
+ ],
+ "1,000 px =": [
+  "px2cm"
+ ],
+ "1,181.1 px": [
+  "px2cm"
+ ],
+ "1,238 m (1,353 yards)": [
+  "micro"
+ ],
+ "1.35 m³ (1,350 L)": [
+  "micro"
+ ],
+ "10 cm": [
+  "ruler"
+ ],
+ "10 cm (3.94 in)": [
+  "micro"
+ ],
+ "10 cm =": [
+  "px2cm"
+ ],
+ "10 in": [
+  "rulerin"
+ ],
+ "10 km": [
+  "micro"
+ ],
+ "10 random questions about Vice City, Leonida, Lucia and Jason, the trailers and the GTA series.": [
+  "games"
+ ],
+ "10.56 litres": [
+  "micro"
+ ],
+ "10.91 km/h": [
+  "micro"
+ ],
+ "1080p (1920x1080)": [
+  "micro"
+ ],
+ "11 cm": [
+  "ruler"
+ ],
+ "11 in": [
+  "rulerin"
+ ],
+ "1182 px": [
+  "micro"
+ ],
+ "119.07 L": [
+  "micro"
+ ],
+ "12 cm": [
+  "ruler"
+ ],
+ "12 in": [
+  "rulerin"
+ ],
+ "12 m²": [
+  "micro"
+ ],
+ "12 × 14 in": [
+  "micro"
+ ],
+ "120 min": [
+  "micro"
+ ],
+ "13 cm": [
+  "ruler"
+ ],
+ "13 in": [
+  "rulerin"
+ ],
+ "13.5 × 15.5 in": [
+  "micro"
+ ],
+ "14 cm": [
+  "ruler"
+ ],
+ "141.75 L": [
+  "micro"
+ ],
+ "143 months": [
+  "prepay"
+ ],
+ "1440p (2560x1440)": [
+  "micro"
+ ],
+ "15 cm": [
+  "ruler"
+ ],
+ "15 km/L": [
+  "micro"
+ ],
+ "1500 W": [
+  "micro"
+ ],
+ "158 × 115 mm": [
+  "micro"
+ ],
+ "16 cm": [
+  "ruler"
+ ],
+ "17 cm": [
+  "ruler"
+ ],
+ "17 h": [
+  "micro"
+ ],
+ "1735689600 (seconds), 1735689600000 (ms)": [
+  "micro"
+ ],
+ "18 cm": [
+  "ruler"
+ ],
+ "18.75 kWh": [
+  "micro"
+ ],
+ "180°": [
+  "pdfrotate"
+ ],
+ "19 cm": [
+  "ruler"
+ ],
+ "2 bedrooms": [
+  "micro"
+ ],
+ "2 cm": [
+  "ruler"
+ ],
+ "2 cups flour 1/2 tsp salt 3 eggs 250 g butter": [
+  "micro"
+ ],
+ "2 in": [
+  "rulerin"
+ ],
+ "2 km": [
+  "micro"
+ ],
+ "2 m³": [
+  "micro"
+ ],
+ "2 x 2 inch (US)": [
+  "micro"
+ ],
+ "2,507.13 kcal/day": [
+  "calorie"
+ ],
+ "2,917 hours": [
+  "micro"
+ ],
+ "2.1 m³": [
+  "micro"
+ ],
+ "2.16 m³ (76 cubic feet)": [
+  "micro"
+ ],
+ "2.29 s": [
+  "micro"
+ ],
+ "2.3 to 7 s": [
+  "micro"
+ ],
+ "2.43 h": [
+  "micro"
+ ],
+ "2.45 L": [
+  "micro"
+ ],
+ "20 cm": [
+  "ruler"
+ ],
+ "20% of 500 =": [
+  "percent"
+ ],
+ "2023-11-14T22:13:20.000Z": [
+  "micro"
+ ],
+ "21 cm": [
+  "ruler"
+ ],
+ "22 cm": [
+  "ruler"
+ ],
+ "220 units": [
+  "micro"
+ ],
+ "23 cm": [
+  "ruler"
+ ],
+ "24 cm": [
+  "ruler"
+ ],
+ "240 people": [
+  "micro"
+ ],
+ "25 cm": [
+  "ruler"
+ ],
+ "25 sq ft": [
+  "micro"
+ ],
+ "26 cm": [
+  "ruler"
+ ],
+ "26 years, 11 months, 4 days": [
+  "age"
+ ],
+ "27 cm": [
+  "ruler"
+ ],
+ "270 kWh": [
+  "micro"
+ ],
+ "28 cm": [
+  "ruler"
+ ],
+ "288 / 500 characters": [
+  "ytags"
+ ],
+ "29 cm": [
+  "ruler"
+ ],
+ "29.22 g": [
+  "micro"
+ ],
+ "2:00 (120 s)": [
+  "micro"
+ ],
+ "2:30 equals:": [
+  "micro"
+ ],
+ "2aae6c35c94fcfb415dbe95f408b9ce91ee846ed": [
+  "micro"
+ ],
+ "3 bedrooms": [
+  "micro"
+ ],
+ "3 cm": [
+  "ruler"
+ ],
+ "3 cups flour 0.75 tsp salt 4.5 eggs 375 g butter": [
+  "micro"
+ ],
+ "3 in": [
+  "rulerin"
+ ],
+ "3 km": [
+  "micro"
+ ],
+ "3,141 kbps (3.14 Mbps)": [
+  "micro"
+ ],
+ "3,333 kbps": [
+  "micro"
+ ],
+ "3-mPmRPnxZi-vwMH": [
+  "pass"
+ ],
+ "306 ml": [
+  "micro"
+ ],
+ "309ecc489c12d6eb4cc40f50c902f2b4d0ed77ee511a7c7a9bcd3ca86d4cd86f989dd35bc5ff499670da34255b45b0cfd830e81f605dcf7dc5542e93ae9cd76f": [
+  "micro"
+ ],
+ "314.16 cm²": [
+  "micro"
+ ],
+ "32 to 36 mm (71% to 80% of height)": [
+  "micro"
+ ],
+ "33.3 months": [
+  "micro"
+ ],
+ "33.4 m²": [
+  "micro"
+ ],
+ "35 x 45 mm (India, UK, EU)": [
+  "micro"
+ ],
+ "35 × 45 mm": [
+  "micro"
+ ],
+ "35.28 mpg": [
+  "micro"
+ ],
+ "360 kWh": [
+  "micro"
+ ],
+ "3:40:00 h:mm": [
+  "micro"
+ ],
+ "4 cm": [
+  "ruler"
+ ],
+ "4 in": [
+  "rulerin"
+ ],
+ "4 km": [
+  "micro"
+ ],
+ "4 mm": [
+  "micro"
+ ],
+ "4 or more bedrooms": [
+  "micro"
+ ],
+ "4,500 frames": [
+  "micro"
+ ],
+ "4.8 m²": [
+  "micro"
+ ],
+ "40 bits": [
+  "micro"
+ ],
+ "40 min": [
+  "micro"
+ ],
+ "400 (47.1% margin)": [
+  "micro"
+ ],
+ "4006381333931 valid": [
+  "micro"
+ ],
+ "404 page and broken links checked": [
+  "micro"
+ ],
+ "409,920 pixels": [
+  "micro"
+ ],
+ "415.48 cm²": [
+  "micro"
+ ],
+ "420 units": [
+  "micro"
+ ],
+ "45.2 m": [
+  "micro"
+ ],
+ "48 m²": [
+  "micro"
+ ],
+ "48 s": [
+  "micro"
+ ],
+ "480p": [
+  "vcompress"
+ ],
+ "480p (854x480)": [
+  "micro"
+ ],
+ "480p:": [
+  "micro"
+ ],
+ "4K (3840x2160)": [
+  "micro"
+ ],
+ "4K:": [
+  "micro"
+ ],
+ "5 cm": [
+  "ruler"
+ ],
+ "5 in": [
+  "rulerin"
+ ],
+ "5 km": [
+  "micro"
+ ],
+ "5 × 5 ft": [
+  "micro"
+ ],
+ "5.28 m (5.77 yards)": [
+  "micro"
+ ],
+ "5.5 hours": [
+  "micro"
+ ],
+ "5012345678900 valid": [
+  "micro"
+ ],
+ "51 x 51 mm": [
+  "micro"
+ ],
+ "562.5 kWh": [
+  "micro"
+ ],
+ "5:00 Intro and news 12:30 Interview 8:15 Q and A 4:00 Outro": [
+  "micro"
+ ],
+ "6 cm": [
+  "ruler"
+ ],
+ "6 in": [
+  "rulerin"
+ ],
+ "6 km": [
+  "micro"
+ ],
+ "6 times per year": [
+  "micro"
+ ],
+ "6,843.75 kWh": [
+  "micro"
+ ],
+ "6.67 L": [
+  "micro"
+ ],
+ "6.67 L per 100 km": [
+  "micro"
+ ],
+ "614 MB (0.61 GB)": [
+  "micro"
+ ],
+ "67 cm": [
+  "micro"
+ ],
+ "7 cm": [
+  "ruler"
+ ],
+ "7 in": [
+  "rulerin"
+ ],
+ "7 km": [
+  "micro"
+ ],
+ "72 km/h (44.74 mph)": [
+  "micro"
+ ],
+ "72.3 bits": [
+  "micro"
+ ],
+ "720p": [
+  "vcompress"
+ ],
+ "720p (1280x720)": [
+  "micro"
+ ],
+ "8 cm": [
+  "ruler"
+ ],
+ "8 in": [
+  "rulerin"
+ ],
+ "8 km": [
+  "micro"
+ ],
+ "8,294,400 pixels": [
+  "micro"
+ ],
+ "8.47 cm": [
+  "px2cm"
+ ],
+ "82 × 47 mm": [
+  "micro"
+ ],
+ "89.6 (easy)": [
+  "micro"
+ ],
+ "8K (7680x4320)": [
+  "micro"
+ ],
+ "9 cm": [
+  "ruler"
+ ],
+ "9 in": [
+  "rulerin"
+ ],
+ "9 kWh": [
+  "micro"
+ ],
+ "9 km": [
+  "micro"
+ ],
+ "9.6 litres": [
+  "micro"
+ ],
+ "90 × 55 mm": [
+  "micro"
+ ],
+ "90° anticlockwise": [
+  "pdfrotate"
+ ],
+ "90° clockwise": [
+  "pdfrotate"
+ ],
+ "942.48 litres": [
+  "micro"
+ ],
+ "96 × 61 mm (1134 × 720 px)": [
+  "micro"
+ ],
+ "<a href=\"/pricing/\">Pricing plans</a> <a href=\"/blog/\">click here</a> <a href=\"https://other.com/\">read more</a> <a href=\"/x/\"></a>": [
+  "micro"
+ ],
+ "<h1>Guide</h1><h2>Setup</h2><h3>Install</h3><h2>Usage</h2>": [
+  "micro"
+ ],
+ "<h1>Hello</h1> <p>This is <strong>bold</strong>, <em>italic</em> and <code>code</code>.</p> <ul><li>One</li><li>Two</li></ul> <p><a href=\"https://example.com\" rel=\"nofollow noopener\">A link</a></p>": [
+  "micro"
+ ],
+ "<h1>Title</h1><h2>Intro</h2><h2>Steps</h2><h4>Detail</h4>": [
+  "micro"
+ ],
+ "<h1>Title</h1><p>Hello <strong>world</strong> and <a href=\"https://example.com\">a link</a>.</p><ul><li>One</li><li>Two</li></ul>": [
+  "micro"
+ ],
+ "<h1>Title</h1><p>This is the visible text of the page. It has two sentences.</p><script>ignore()</script>": [
+  "micro"
+ ],
+ "<img src=\"a.jpg\" alt=\"A red car\"><img src=\"b.jpg\"><img src=\"c.jpg\" alt=\"\">": [
+  "micro"
+ ],
+ "<img src=\"b.jpg\">": [
+  "micro"
+ ],
+ "<link rel=\"alternate\" hreflang=\"en\" href=\"https://example.com/\"> <link rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://example.com/pt-br/\"> <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://example.com/\">": [
+  "micro"
+ ],
+ "<root> <item id=\"1\">Hello </item> <item id=\"2\">World </item> </root>": [
+  "micro"
+ ],
+ "<root><item id=\"1\">Hello</item><item id=\"2\">World</item></root>": [
+  "micro"
+ ],
+ "<script type=\"application/ld+json\"> { \"@context\": \"https://schema.org\", \"@type\": \"BreadcrumbList\", \"itemListElement\": [ { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://example.com/\" }, { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Blog\", \"item\": \"https://example.com/blog/\" }, { \"@type\": \"ListItem\", \"position\": 3, \"name\": \"Post\", \"item\": \"https://example.com/blog/post/\" } ] } </script>": [
+  "micro"
+ ],
+ "<script type=\"application/ld+json\"> { \"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [ { \"@type\": \"Question\", \"name\": \"What is a free tool?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"A tool you can use without paying.\" } }, { \"@type\": \"Question\", \"name\": \"Do I need to sign up?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No signup is needed.\" } } ] } </script>": [
+  "micro"
+ ],
+ "<title>My Page Title</title> <meta name=\"description\" content=\"A short summary of the page.\"> <link rel=\"canonical\" href=\"https://example.com/\"> <meta property=\"og:title\" content=\"My Page Title\"> <meta property=\"og:description\" content=\"A short summary of the page.\"> <meta property=\"og:url\" content=\"https://example.com/\"> <meta name=\"twitter:card\" content=\"summary\">": [
+  "meta"
+ ],
+ "<urlset><url><loc>https://example.com/a/</loc></url><url><loc>https://example.com/a</loc></url><url><loc>https://example.com/b/</loc></url></urlset>": [
+  "micro"
+ ],
+ "<urlset><url><loc>https://example.com/a/</loc><lastmod>2025-01-10</lastmod></url><url><loc>https://example.com/b/</loc></url></urlset>": [
+  "micro"
+ ],
+ "= 84.67 mm = 3.33 in": [
+  "px2cm"
+ ],
+ "A general estimate of 35 ml per kg. Needs vary with heat, activity and health.": [
+  "micro"
+ ],
+ "A general guide. Heavy furniture and boxes stacked high may change the size you need.": [
+  "micro"
+ ],
+ "A link": [
+  "micro"
+ ],
+ "A rough guide for plain stockinette with 10% extra. Always buy an extra skein and check the gauge.": [
+  "micro"
+ ],
+ "A smaller pan usually needs a longer bake at a slightly lower heat; a larger pan bakes faster. Check early.": [
+  "micro"
+ ],
+ "A tool you can use without paying.": [
+  "micro"
+ ],
+ "A very rough rule. Species, filtration, temperament and adult size matter more.": [
+  "micro"
+ ],
+ "ARR:": [
+  "micro"
+ ],
+ "Aarav Iyer": [
+  "names"
+ ],
+ "About_Us": [
+  "micro"
+ ],
+ "Abril Fatface + Poppins": [
+  "fontpair"
+ ],
+ "Activity": [
+  "calorie"
+ ],
+ "Ad spend (% of price)": [
+  "micro"
+ ],
+ "Add furniture separately and leave 10% free space in the vehicle.": [
+  "micro"
+ ],
+ "Adobe Photoshop document": [
+  "micro"
+ ],
+ "Africa/Lagos": [
+  "micro"
+ ],
+ "Age (years)": [
+  "calorie"
+ ],
+ "Age:": [
+  "age"
+ ],
+ "Air conditioner 1.5 ton (1500 W)": [
+  "micro"
+ ],
+ "Alex | travel photographer Turning moments into stories 🎯": [
+  "igbio"
+ ],
+ "Alt text on images": [
+  "micro"
+ ],
+ "Ambrosia": [
+  "micro"
+ ],
+ "America/Chicago": [
+  "micro"
+ ],
+ "America/Los_Angeles": [
+  "micro"
+ ],
+ "America/New_York": [
+  "micro"
+ ],
+ "America/Sao_Paulo": [
+  "micro"
+ ],
+ "Amount (optional)": [
+  "qr"
+ ],
+ "Amount (₹)": [
+  "gst"
+ ],
+ "Analytics": [
+  "micro"
+ ],
+ "Analytics installed and tested": [
+  "micro"
+ ],
+ "Ananya Mehta": [
+  "names"
+ ],
+ "Anchor text": [
+  "micro"
+ ],
+ "Angle (deg)": [
+  "grad"
+ ],
+ "Annual CTC (₹)": [
+  "salary"
+ ],
+ "Annual cost of goods sold": [
+  "micro"
+ ],
+ "Annual income (₹)": [
+  "tax"
+ ],
+ "Annuity amount: ₹45,58,650.65, pension about": [
+  "nps"
+ ],
+ "Annuity rate (% per year)": [
+  "nps"
+ ],
+ "Any": [
+  "micro"
+ ],
+ "Any text or numbers.": [
+  "barcode"
+ ],
+ "Appliance": [
+  "micro"
+ ],
+ "Approx. entropy:": [
+  "micro"
+ ],
+ "Approx. stopping distance on dry road:": [
+  "micro"
+ ],
+ "Approximate date:": [
+  "micro"
+ ],
+ "Arjun Khan": [
+  "names"
+ ],
+ "Asia/Dubai": [
+  "micro"
+ ],
+ "Asia/Jakarta": [
+  "micro"
+ ],
+ "Asia/Kolkata": [
+  "micro"
+ ],
+ "Asia/Kolkata:": [
+  "micro"
+ ],
+ "Asia/Riyadh": [
+  "micro"
+ ],
+ "Asia/Singapore": [
+  "micro"
+ ],
+ "Asia/Tokyo": [
+  "micro"
+ ],
+ "Aspect ratio:": [
+  "aspect"
+ ],
+ "Assumes a returned order costs shipping both ways and the product is resold.": [
+  "micro"
+ ],
+ "Assumes employer and employee PF of 12%, and gratuity of about 4.81% of basic inside the CTC. Income tax is not deducted. Your payslip may differ.": [
+  "salary"
+ ],
+ "Assumes random characters. Common words and patterns are weaker than this estimate.": [
+  "micro"
+ ],
+ "At 1.25x:": [
+  "micro"
+ ],
+ "At 1.5x:": [
+  "micro"
+ ],
+ "At 2x:": [
+  "micro"
+ ],
+ "At width 1280, height =": [
+  "aspect"
+ ],
+ "Attire and jewellery (10%)": [
+  "micro"
+ ],
+ "Audio bitrate (kbps)": [
+  "micro"
+ ],
+ "Australia/Sydney": [
+  "micro"
+ ],
+ "Average (last 5)": [
+  "games"
+ ],
+ "Average adult fish length (cm)": [
+  "micro"
+ ],
+ "Average customer lifetime:": [
+  "micro"
+ ],
+ "Average daily sales (units)": [
+  "micro"
+ ],
+ "Average hours per task": [
+  "micro"
+ ],
+ "Average inventory value": [
+  "micro"
+ ],
+ "Average items per order": [
+  "micro"
+ ],
+ "Average order value": [
+  "micro"
+ ],
+ "Average revenue per user per month": [
+  "micro"
+ ],
+ "Average speed from distance and time:": [
+  "micro"
+ ],
+ "Average view duration (mm:ss)": [
+  "micro"
+ ],
+ "Average views per post": [
+  "micro"
+ ],
+ "B has:": [
+  "micro"
+ ],
+ "BMI:": [
+  "bmi"
+ ],
+ "BMR: 1,617.5 kcal/day": [
+  "calorie"
+ ],
+ "Background": [
+  "barcode"
+ ],
+ "Backspace": [
+  "games"
+ ],
+ "Backstory": [
+  "micro"
+ ],
+ "Backups and uptime monitoring on": [
+  "micro"
+ ],
+ "Bag size (litres)": [
+  "micro"
+ ],
+ "Bags needed:": [
+  "micro"
+ ],
+ "Balance after 10 years:": [
+  "swp"
+ ],
+ "Balanced": [
+  "vcompress"
+ ],
+ "Banquet round tables (1.7 m² per person)": [
+  "micro"
+ ],
+ "Bar color": [
+  "barcode"
+ ],
+ "Bar width:": [
+  "barcode"
+ ],
+ "Barcode type": [
+  "barcode"
+ ],
+ "Base font size (px)": [
+  "micro"
+ ],
+ "Basic checks only. Test final pages with Google’s Rich Results Test.": [
+  "micro"
+ ],
+ "Basic salary (% of CTC)": [
+  "salary"
+ ],
+ "Basic salary + DA per year (₹)": [
+  "hra"
+ ],
+ "Beach influencer": [
+  "micro"
+ ],
+ "Bed area:": [
+  "micro"
+ ],
+ "Bed length (m)": [
+  "micro"
+ ],
+ "Bed width (m)": [
+  "micro"
+ ],
+ "Bedtime (HH:MM)": [
+  "micro"
+ ],
+ "Best": [
+  "games"
+ ],
+ "Biker club": [
+  "micro"
+ ],
+ "Bitrate and file size grow roughly with pixel count at the same quality.": [
+  "micro"
+ ],
+ "Bleed (mm)": [
+  "micro"
+ ],
+ "Block size (px)": [
+  "micro"
+ ],
+ "Blog": [
+  "micro"
+ ],
+ "Body weight (kg)": [
+  "micro"
+ ],
+ "Border color": [
+  "micro"
+ ],
+ "Border width (px)": [
+  "micro"
+ ],
+ "Bot:": [
+  "micro"
+ ],
+ "Break": [
+  "micro"
+ ],
+ "Break during lecture (minutes)": [
+  "micro"
+ ],
+ "Break-even ROAS:": [
+  "micro"
+ ],
+ "Browser:": [
+  "micro"
+ ],
+ "Budget per guest:": [
+  "micro"
+ ],
+ "Buffer days before the deadline": [
+  "micro"
+ ],
+ "Buffer for revisions (%)": [
+  "micro"
+ ],
+ "Build something people love": [
+  "fontpair"
+ ],
+ "Bulky": [
+  "micro"
+ ],
+ "Bundle discount (%)": [
+  "micro"
+ ],
+ "Bundle price:": [
+  "micro"
+ ],
+ "Business website": [
+  "micro"
+ ],
+ "C": [
+  "unit"
+ ],
+ "C1: stock concentration": [
+  "micro"
+ ],
+ "C2: final concentration": [
+  "micro"
+ ],
+ "C5 (162 × 229 mm)": [
+  "micro"
+ ],
+ "CAGR:": [
+  "cagr"
+ ],
+ "COD handling fee": [
+  "micro"
+ ],
+ "COD return rate (%)": [
+  "micro"
+ ],
+ "CSV data": [
+  "micro"
+ ],
+ "Calibration: adjust until the box below matches a real credit card (3.37 in wide)": [
+  "rulerin"
+ ],
+ "Calibration: adjust until the box below matches a real credit card (85.6 mm wide)": [
+  "ruler"
+ ],
+ "Canonical URLs and hreflang (if multilingual)": [
+  "micro"
+ ],
+ "Capacity:": [
+  "micro"
+ ],
+ "Capitalize words": [
+  "micro"
+ ],
+ "Caption": [
+  "micro"
+ ],
+ "Card height (mm)": [
+  "micro"
+ ],
+ "Card width (mm)": [
+  "micro"
+ ],
+ "Caveat": [
+  "hand"
+ ],
+ "Ceiling fan (75 W)": [
+  "micro"
+ ],
+ "Changed": [
+  "diff"
+ ],
+ "Char": [
+  "micro"
+ ],
+ "Character": [
+  "micro"
+ ],
+ "Check": [
+  "micro"
+ ],
+ "Choose a file to hash.": [
+  "micro"
+ ],
+ "Choose a thumbnail image": [
+  "micro"
+ ],
+ "Choose an image (target ≤ 100 KB)": [
+  "imgcompress"
+ ],
+ "Choose an image (target ≤ 20 KB)": [
+  "imgcompress"
+ ],
+ "Choose an image (target ≤ 200 KB)": [
+  "imgcompress"
+ ],
+ "Choose an image (target ≤ 50 KB)": [
+  "imgcompress"
+ ],
+ "Choose an image to start.": [
+  "micro"
+ ],
+ "Choose images": [
+  "micro"
+ ],
+ "Choose two files.": [
+  "micro"
+ ],
+ "Choose two or more files.": [
+  "micro"
+ ],
+ "Choose your photo": [
+  "imgfit"
+ ],
+ "City (optional)": [
+  "igbio"
+ ],
+ "Classroom (1.5 m² per person)": [
+  "micro"
+ ],
+ "Cleaned": [
+  "micro"
+ ],
+ "Clear call to action on key pages": [
+  "micro"
+ ],
+ "Click a symbol to copy it.": [
+  "symbols"
+ ],
+ "Click or press Space when the box turns green": [
+  "games"
+ ],
+ "Click to start": [
+  "games"
+ ],
+ "Closest standard:": [
+  "micro"
+ ],
+ "Cocktail standing (0.8 m² per person)": [
+  "micro"
+ ],
+ "Codabar (digits and - $ : / . +)": [
+  "barcode"
+ ],
+ "Code 128 (any text, most flexible)": [
+  "barcode"
+ ],
+ "Code 39 (capital letters, digits, - . $ / + % space)": [
+  "barcode"
+ ],
+ "Code point": [
+  "micro"
+ ],
+ "Color 1": [
+  "grad"
+ ],
+ "Color 2": [
+  "grad"
+ ],
+ "Column A (one value per line)": [
+  "micro"
+ ],
+ "Column B (one value per line)": [
+  "micro"
+ ],
+ "Columns": [
+  "micro"
+ ],
+ "Columns × rows:": [
+  "micro"
+ ],
+ "Comment rate:": [
+  "micro"
+ ],
+ "Comments": [
+  "micro"
+ ],
+ "Commission (%)": [
+  "micro"
+ ],
+ "Commission:": [
+  "micro"
+ ],
+ "Compounds per year": [
+  "compound"
+ ],
+ "Compress video": [
+  "vcompress"
+ ],
+ "Contact details and about page": [
+  "micro"
+ ],
+ "Contact: jane@example.com, +1 415 555 0132, server 192.168.1.10": [
+  "micro"
+ ],
+ "Content": [
+  "micro"
+ ],
+ "Conversion or goal tracking set up": [
+  "micro"
+ ],
+ "Convert": [
+  "imgconvert"
+ ],
+ "Convert font": [
+  "fontconv"
+ ],
+ "Convert to Excel": [
+  "pdf2excel"
+ ],
+ "Convert to JPG": [
+  "pdf2jpg"
+ ],
+ "Convert to Word": [
+  "pdf2word"
+ ],
+ "Converted Unicode text appears here.": [
+  "krutidev"
+ ],
+ "Cookie notice where required": [
+  "micro"
+ ],
+ "Cop": [
+  "micro"
+ ],
+ "Copy Bold": [
+  "fancy"
+ ],
+ "Copy Bold Italic": [
+  "fancy"
+ ],
+ "Copy Bubble": [
+  "fancy"
+ ],
+ "Copy Italic": [
+  "fancy"
+ ],
+ "Copy Monospace": [
+  "fancy"
+ ],
+ "Copy Sans Bold": [
+  "fancy"
+ ],
+ "Copy Strikethrough": [
+  "fancy"
+ ],
+ "Copy Underline": [
+  "fancy"
+ ],
+ "Copy it into Instagram. The blank lines now stay in place.": [
+  "micro"
+ ],
+ "Coral Snakes": [
+  "micro"
+ ],
+ "Corner radius (0 to 100%)": [
+  "micro"
+ ],
+ "Corpus at age 60:": [
+  "nps"
+ ],
+ "Correct check digit:": [
+  "micro"
+ ],
+ "Cost of handling returns:": [
+  "micro"
+ ],
+ "Cost per km:": [
+  "micro"
+ ],
+ "Cost per return (shipping and handling)": [
+  "micro"
+ ],
+ "Cost per serving:": [
+  "micro"
+ ],
+ "Could not load live rates. Please try again.": [
+  "fx"
+ ],
+ "Count Saturdays as working days": [
+  "micro"
+ ],
+ "Coverage (m² per litre)": [
+  "micro"
+ ],
+ "Create": [
+  "imgfit"
+ ],
+ "Create 3D model": [
+  "img3d"
+ ],
+ "Create image": [
+  "hand"
+ ],
+ "Create lithophane STL": [
+  "litho"
+ ],
+ "Creative": [
+  "paraphrase"
+ ],
+ "Crew": [
+  "micro"
+ ],
+ "Cron expression (minute hour day month weekday)": [
+  "micro"
+ ],
+ "Crop": [
+  "crop"
+ ],
+ "Crossfade length (seconds)": [
+  "micro"
+ ],
+ "Cubic feet:": [
+  "micro"
+ ],
+ "Cubic metres:": [
+  "micro"
+ ],
+ "Current age": [
+  "nps"
+ ],
+ "Current grade (%)": [
+  "micro"
+ ],
+ "Current level (dB or LUFS)": [
+  "micro"
+ ],
+ "Current subscribers": [
+  "micro"
+ ],
+ "Customer saves:": [
+  "micro"
+ ],
+ "Cylinder": [
+  "micro"
+ ],
+ "DK": [
+  "micro"
+ ],
+ "DM Serif Display + DM Sans": [
+  "fontpair"
+ ],
+ "Daily average:": [
+  "micro"
+ ],
+ "Daily target:": [
+  "micro"
+ ],
+ "Daily word": [
+  "games"
+ ],
+ "Daily word: guess it in 6 tries.": [
+  "games"
+ ],
+ "Date and time (YYYY-MM-DD HH:MM)": [
+  "micro"
+ ],
+ "Date of birth": [
+  "age"
+ ],
+ "Date to timestamp:": [
+  "micro"
+ ],
+ "Days left:": [
+  "micro"
+ ],
+ "Days of inventory:": [
+  "micro"
+ ],
+ "Days per month": [
+  "micro"
+ ],
+ "Decimal:": [
+  "micro"
+ ],
+ "Decode": [
+  "b64"
+ ],
+ "Decoded": [
+  "micro"
+ ],
+ "Decoded in your browser. The signature is not verified; never paste production secrets into untrusted tools.": [
+  "micro"
+ ],
+ "Decor and flowers (10%)": [
+  "micro"
+ ],
+ "Description": [
+  "meta"
+ ],
+ "Descriptions:": [
+  "micro"
+ ],
+ "Designed for English text.": [
+  "micro"
+ ],
+ "Dev Taylor": [
+  "names"
+ ],
+ "Device:": [
+  "micro"
+ ],
+ "Diameter (cylinder) or length (rectangle) in cm": [
+  "micro"
+ ],
+ "Difference:": [
+  "micro"
+ ],
+ "Digits without the check digit (7, 11, 12 or 13 digits)": [
+  "micro"
+ ],
+ "Direct file link (https://...)": [
+  "dlvideo"
+ ],
+ "Direct video link (https://.../video.mp4)": [
+  "dlvideo"
+ ],
+ "Discount tiers as qty:percent, comma separated": [
+  "micro"
+ ],
+ "Distance (km)": [
+  "micro"
+ ],
+ "Distance covered for speed from time (km)": [
+  "micro"
+ ],
+ "Distance to travel (km)": [
+  "micro"
+ ],
+ "Distance travelled (km)": [
+  "micro"
+ ],
+ "Do I need to sign up?": [
+  "micro"
+ ],
+ "Document with bleed:": [
+  "micro"
+ ],
+ "Doors and windows area (m²)": [
+  "micro"
+ ],
+ "Download SVG": [
+  "barcode"
+ ],
+ "Drag on the protractor to measure an angle.": [
+  "protractor"
+ ],
+ "Drink": [
+  "micro"
+ ],
+ "Due date": [
+  "micro"
+ ],
+ "Duplicate groups:": [
+  "micro"
+ ],
+ "Duration (minutes)": [
+  "micro"
+ ],
+ "Duration (seconds)": [
+  "micro"
+ ],
+ "Duration (years)": [
+  "sip"
+ ],
+ "Duration if frames are kept (speed change):": [
+  "micro"
+ ],
+ "Duration:": [
+  "micro"
+ ],
+ "Dwayne \"Dos Dedos\" Hargrove": [
+  "micro"
+ ],
+ "EAN-13 (12 or 13 digits, retail)": [
+  "barcode"
+ ],
+ "EAN-13 numbers (one per line)": [
+  "micro"
+ ],
+ "EAN-8 (7 or 8 digits)": [
+  "barcode"
+ ],
+ "EMI: ₹17,356.46": [
+  "prepay"
+ ],
+ "Edit the size to match your form, then press Create.": [
+  "imgfit"
+ ],
+ "Elapsed": [
+  "micro"
+ ],
+ "Elements:": [
+  "micro"
+ ],
+ "Emails (one per line)": [
+  "micro"
+ ],
+ "Emma Smith": [
+  "names"
+ ],
+ "Empty alt (ok only for decorative images):": [
+  "micro"
+ ],
+ "Encode": [
+  "b64"
+ ],
+ "Encoded": [
+  "micro"
+ ],
+ "End": [
+  "micro"
+ ],
+ "End date": [
+  "micro"
+ ],
+ "End time (HH:MM)": [
+  "micro"
+ ],
+ "Ends": [
+  "micro"
+ ],
+ "Engagement rate (%)": [
+  "micro"
+ ],
+ "Engagement rate:": [
+  "micro"
+ ],
+ "Engine:": [
+  "micro"
+ ],
+ "Enlarge by": [
+  "upscale"
+ ],
+ "Enter": [
+  "games"
+ ],
+ "Enter details to generate your QR code.": [
+  "qr"
+ ],
+ "Entity": [
+  "micro"
+ ],
+ "Entropy:": [
+  "micro"
+ ],
+ "Episode length (minutes)": [
+  "micro"
+ ],
+ "Estimate only; actual returns vary.": [
+  "nps"
+ ],
+ "Estimate using the Mifflin-St Jeor formula. Not medical advice.": [
+  "calorie"
+ ],
+ "Estimated capacity:": [
+  "micro"
+ ],
+ "Estimated cost per month:": [
+  "micro"
+ ],
+ "Estimated gain: ₹5,61,695.38": [
+  "sip"
+ ],
+ "Estimated gain: ₹7,30,917.66": [
+  "stepsip"
+ ],
+ "Estimated hours:": [
+  "micro"
+ ],
+ "Estimated size:": [
+  "micro"
+ ],
+ "Estimated yarn:": [
+  "micro"
+ ],
+ "Europe/London": [
+  "micro"
+ ],
+ "Europe/Paris": [
+  "micro"
+ ],
+ "Everett \"Flash\" Rivera": [
+  "micro"
+ ],
+ "Everett \"Flash\" Rivera - Palm Street Crew Jolene \"Mamba\" Romano - Keys Kings Ezequiel \"Chains\" Delgado - Coral Snakes Dwayne \"Dos Dedos\" Hargrove - Palm Street Crew Rosalia \"Tide\" Kessler - Coral Snakes": [
+  "micro"
+ ],
+ "Exact ratio:": [
+  "micro"
+ ],
+ "Exam date": [
+  "micro"
+ ],
+ "Exempt HRA:": [
+  "hra"
+ ],
+ "Expected SHA-256 (optional)": [
+  "micro"
+ ],
+ "Expected profit per COD order:": [
+  "micro"
+ ],
+ "Expected profit per prepaid order:": [
+  "micro"
+ ],
+ "Extension:": [
+  "micro"
+ ],
+ "Extra for shrinkage and cutting (%)": [
+  "micro"
+ ],
+ "Extra for spillage (%)": [
+  "micro"
+ ],
+ "Extra months": [
+  "gratuity"
+ ],
+ "Extra payment per month (₹)": [
+  "prepay"
+ ],
+ "Extract MP3": [
+  "vmp3"
+ ],
+ "Extract text": [
+  "ocrimg"
+ ],
+ "Extract text from scanned PDF": [
+  "ocrpdf"
+ ],
+ "Ezequiel \"Chains\" Delgado": [
+  "micro"
+ ],
+ "F": [
+  "unit"
+ ],
+ "FY 2026-27 slabs and rebate. Surcharge (income above INR 50 lakh) not included. Estimate only; consult a tax professional.": [
+  "tax"
+ ],
+ "Fabric to buy:": [
+  "micro"
+ ],
+ "Fabric width (cm)": [
+  "micro"
+ ],
+ "Facebook post": [
+  "micro"
+ ],
+ "Favicon and social share images added": [
+  "micro"
+ ],
+ "Fictional names for fun. Unofficial fan tool, not affiliated with Rockstar Games.": [
+  "micro"
+ ],
+ "Field": [
+  "micro"
+ ],
+ "File extension": [
+  "micro"
+ ],
+ "File extension or MIME type": [
+  "micro"
+ ],
+ "File type:": [
+  "micro"
+ ],
+ "Final marks the practicals count for": [
+  "micro"
+ ],
+ "Final value": [
+  "cagr"
+ ],
+ "Fingering": [
+  "micro"
+ ],
+ "Finish by:": [
+  "micro"
+ ],
+ "Finish time (h:mm:ss or mm:ss)": [
+  "micro"
+ ],
+ "Finish time:": [
+  "micro"
+ ],
+ "First file": [
+  "micro"
+ ],
+ "First line Second paragraph #tag #tag2": [
+  "micro"
+ ],
+ "First line ⠀ Second paragraph ⠀ #tag #tag2": [
+  "micro"
+ ],
+ "Fixed fee per order": [
+  "micro"
+ ],
+ "Flesch reading ease:": [
+  "micro"
+ ],
+ "Floor area:": [
+  "micro"
+ ],
+ "Floor length (m)": [
+  "micro"
+ ],
+ "Floor width (m)": [
+  "micro"
+ ],
+ "Fluent": [
+  "paraphrase"
+ ],
+ "Focus minutes": [
+  "micro"
+ ],
+ "Follower-based reference (about 100 per 10k followers, scaled by engagement):": [
+  "micro"
+ ],
+ "Followers": [
+  "micro"
+ ],
+ "Formal": [
+  "paraphrase"
+ ],
+ "Formula: salary × 15 × years ÷ 26 for employers covered by the Gratuity Act. Check the current tax-exempt limit.": [
+  "gratuity"
+ ],
+ "Fragment:": [
+  "micro"
+ ],
+ "Frame moulding width (inches)": [
+  "micro"
+ ],
+ "Frame outer size:": [
+  "micro"
+ ],
+ "Frame rate (fps)": [
+  "micro"
+ ],
+ "Frame ratio:": [
+  "micro"
+ ],
+ "Frames at target fps:": [
+  "micro"
+ ],
+ "Free online tools that run in your browser. Free online tools that run in your browser. Calculate loan EMI with interest and tenure in seconds.": [
+  "micro"
+ ],
+ "Free tools make daily work easier. Pick a tool, enter your values and see the result at once.": [
+  "micro"
+ ],
+ "Fri, 15 Jan 2027 08:00:00 GMT": [
+  "micro"
+ ],
+ "Friday": [
+  "micro"
+ ],
+ "From time zone": [
+  "micro"
+ ],
+ "From unit": [
+  "micro"
+ ],
+ "Fuel needed:": [
+  "micro"
+ ],
+ "Fuel price (per litre)": [
+  "micro"
+ ],
+ "Fuel use:": [
+  "micro"
+ ],
+ "Fuel used (litres)": [
+  "micro"
+ ],
+ "Full basic salary": [
+  "salary"
+ ],
+ "GST rate (%)": [
+  "gst"
+ ],
+ "GST: ₹180": [
+  "gst"
+ ],
+ "Gain to apply:": [
+  "micro"
+ ],
+ "Gender": [
+  "micro"
+ ],
+ "Generate": [
+  "micro"
+ ],
+ "Generate UUIDs": [
+  "uuid"
+ ],
+ "Generate depth map": [
+  "depthmap"
+ ],
+ "Generate names": [
+  "names"
+ ],
+ "Generate password": [
+  "pass"
+ ],
+ "Germination rate:": [
+  "micro"
+ ],
+ "Goal progress:": [
+  "micro"
+ ],
+ "Goal subscribers": [
+  "micro"
+ ],
+ "Good": [
+  "micro"
+ ],
+ "Grade level:": [
+  "micro"
+ ],
+ "Gratuity:": [
+  "gratuity"
+ ],
+ "Grew up in Port Gellhorn running errands for the neighborhood crew and learned every back alley by heart.": [
+  "micro"
+ ],
+ "Grew up in Vice City running errands for the neighborhood crew and learned every back alley by heart.": [
+  "micro"
+ ],
+ "Groups": [
+  "micro"
+ ],
+ "Guidance only. Requirements change; check the official site of the issuing country.": [
+  "micro"
+ ],
+ "H": [
+  "micro"
+ ],
+ "H1: Title": [
+  "micro"
+ ],
+ "H2: Intro": [
+  "micro"
+ ],
+ "H2: Steps": [
+  "micro"
+ ],
+ "H4: Detail": [
+  "micro"
+ ],
+ "HEX:": [
+  "color"
+ ],
+ "HRA received per year (₹)": [
+  "hra"
+ ],
+ "HSL: 8°, 77%, 44%": [
+  "color"
+ ],
+ "HTML": [
+  "micro"
+ ],
+ "HTML code": [
+  "micro"
+ ],
+ "HTML or text": [
+  "micro"
+ ],
+ "HTTP/2 200 content-type: text/html; charset=utf-8 strict-transport-security: max-age=63072000 x-content-type-options: nosniff cache-control: public, max-age=0": [
+  "micro"
+ ],
+ "HTTPS and redirects from http and www set up": [
+  "micro"
+ ],
+ "Hashtags:": [
+  "micro"
+ ],
+ "Head height (chin to top of head):": [
+  "micro"
+ ],
+ "Height keeps the original proportions.": [
+  "imgresize"
+ ],
+ "Height or water depth (cm)": [
+  "micro"
+ ],
+ "Height:": [
+  "barcode"
+ ],
+ "Hello": [
+  "micro"
+ ],
+ "Hello, welcome to WorldsBestFreeTools.": [
+  "tts"
+ ],
+ "Hi, I'm Alex 👋 travel photographer Follow the journey ⬇️": [
+  "igbio"
+ ],
+ "High quality": [
+  "vcompress"
+ ],
+ "Highlight color": [
+  "micro"
+ ],
+ "Holidays to exclude": [
+  "micro"
+ ],
+ "Home size": [
+  "micro"
+ ],
+ "Home | https://example.com/ Blog | https://example.com/blog/ Post | https://example.com/blog/post/": [
+  "micro"
+ ],
+ "Homemade Apple": [
+  "hand"
+ ],
+ "Horizontal gap (mm)": [
+  "micro"
+ ],
+ "Horizontal position (% from left)": [
+  "sign"
+ ],
+ "Host:": [
+  "micro"
+ ],
+ "Hours per topic (before revision):": [
+  "micro"
+ ],
+ "Hours used per day": [
+  "micro"
+ ],
+ "Hours you can work per day": [
+  "micro"
+ ],
+ "How many characters": [
+  "micro"
+ ],
+ "How many numbers": [
+  "micro"
+ ],
+ "H̲e̲l̲l̲o̲ ̲W̲o̲r̲l̲d̲": [
+  "fancy"
+ ],
+ "H̶e̶l̶l̶o̶ ̶W̶o̶r̶l̶d̶": [
+  "fancy"
+ ],
+ "INSERT INTO users (id, name, city) VALUES (1, 'Asha', 'Pune'); INSERT INTO users (id, name, city) VALUES (2, 'Ravi', 'Delhi');": [
+  "micro"
+ ],
+ "ISBN-10 or ISBN-13": [
+  "micro"
+ ],
+ "ISO 8601:": [
+  "micro"
+ ],
+ "ITF-14 (13 or 14 digits, cartons)": [
+  "barcode"
+ ],
+ "Ignore upper and lower case": [
+  "micro"
+ ],
+ "Images:": [
+  "micro"
+ ],
+ "In both (2)": [
+  "micro"
+ ],
+ "Increment from old to new:": [
+  "micro"
+ ],
+ "Indie Flower": [
+  "hand"
+ ],
+ "Ingredients (one per line)": [
+  "micro"
+ ],
+ "Initial value": [
+  "cagr"
+ ],
+ "Instagram Reels": [
+  "micro"
+ ],
+ "Instagram bio": [
+  "micro"
+ ],
+ "Instagram caption": [
+  "micro"
+ ],
+ "Interest earned: ₹46,932.81": [
+  "compound"
+ ],
+ "Interest earned: ₹48,594.74": [
+  "compound"
+ ],
+ "Interest earned: ₹48,984.57": [
+  "compound"
+ ],
+ "Interest rate (% per year, set by Govt.)": [
+  "ppf"
+ ],
+ "Interest saved:": [
+  "prepay"
+ ],
+ "Interest: ₹18,18,209.22": [
+  "ppf"
+ ],
+ "Interleaved 2 of 5 (even number of digits)": [
+  "barcode"
+ ],
+ "Inventory turnover:": [
+  "micro"
+ ],
+ "Invested: ₹22,50,000": [
+  "ppf"
+ ],
+ "Invested: ₹6,00,000": [
+  "sip"
+ ],
+ "Invested: ₹9,56,245.48": [
+  "stepsip"
+ ],
+ "Item 1 price": [
+  "micro"
+ ],
+ "Item 2 price": [
+  "micro"
+ ],
+ "Item 3 price (0 if none)": [
+  "micro"
+ ],
+ "Items bought separately:": [
+  "micro"
+ ],
+ "JPG": [
+  "imgconvert"
+ ],
+ "JSON-LD (with or without the script tag)": [
+  "micro"
+ ],
+ "JWT": [
+  "micro"
+ ],
+ "Jolene \"Mamba\" Romano": [
+  "micro"
+ ],
+ "K": [
+  "unit"
+ ],
+ "Kabir Sharma": [
+  "names"
+ ],
+ "Keep fire-safety limits and exits in mind; the venue licence limit always applies.": [
+  "micro"
+ ],
+ "Keep original": [
+  "vcompress"
+ ],
+ "Key column number (0 = whole row)": [
+  "micro"
+ ],
+ "Keys Kings": [
+  "micro"
+ ],
+ "LED bulb (9 W)": [
+  "micro"
+ ],
+ "Label height (mm)": [
+  "micro"
+ ],
+ "Label width (mm)": [
+  "micro"
+ ],
+ "Labels per sheet:": [
+  "micro"
+ ],
+ "Landscape": [
+  "micro"
+ ],
+ "Laptop (60 W)": [
+  "micro"
+ ],
+ "Large boxes (0.12 m³ each)": [
+  "micro"
+ ],
+ "Last": [
+  "games"
+ ],
+ "Last drawn monthly salary: basic + DA (₹)": [
+  "gratuity"
+ ],
+ "Layout": [
+  "micro"
+ ],
+ "Lead time (days)": [
+  "micro"
+ ],
+ "Least of: HRA received (₹2,40,000), rent minus 10% of salary (₹2,40,000), 50% of salary (₹3,00,000). Applies to the old regime. Check which cities count as metro under current rules.": [
+  "hra"
+ ],
+ "Lecture time:": [
+  "micro"
+ ],
+ "Lectures per week": [
+  "micro"
+ ],
+ "Left (px)": [
+  "crop"
+ ],
+ "Left a quiet job in Ambrosia after one bad night and never looked back.": [
+  "micro"
+ ],
+ "Legal": [
+  "micro"
+ ],
+ "Length (cm)": [
+  "micro"
+ ],
+ "Length (m)": [
+  "micro"
+ ],
+ "Length of each piece (cm)": [
+  "micro"
+ ],
+ "Length:": [
+  "micro"
+ ],
+ "Liam Patel": [
+  "names"
+ ],
+ "Light (1-3 days/week)": [
+  "calorie"
+ ],
+ "Like rate:": [
+  "micro"
+ ],
+ "Likes": [
+  "micro"
+ ],
+ "Limit": [
+  "micro"
+ ],
+ "Linear multiplier:": [
+  "micro"
+ ],
+ "Lines starting with + were added, - removed.": [
+  "diff"
+ ],
+ "LinkedIn post": [
+  "micro"
+ ],
+ "Links:": [
+  "micro"
+ ],
+ "Long break after 3 sessions (minutes)": [
+  "micro"
+ ],
+ "Long break after 4": [
+  "micro"
+ ],
+ "Loving this #travel #Travel #photography #sunsetvibes": [
+  "micro"
+ ],
+ "Low (smallest file)": [
+  "pdfcompress"
+ ],
+ "Lump sum: ₹68,37,975.97": [
+  "nps"
+ ],
+ "MIME type:": [
+  "micro"
+ ],
+ "MRR:": [
+  "micro"
+ ],
+ "Mafia family": [
+  "micro"
+ ],
+ "Maintenance:": [
+  "calorie"
+ ],
+ "Marathi": [
+  "ocrimg"
+ ],
+ "Margin all around (mm)": [
+  "micro"
+ ],
+ "Margin per order:": [
+  "micro"
+ ],
+ "Markdown": [
+  "micro"
+ ],
+ "Markdown list": [
+  "micro"
+ ],
+ "Markdown table": [
+  "micro"
+ ],
+ "Marketplace commission (%)": [
+  "micro"
+ ],
+ "Marks obtained (comma separated)": [
+  "micro"
+ ],
+ "Mass for 1 M in this volume:": [
+  "micro"
+ ],
+ "Mass of solute (g)": [
+  "micro"
+ ],
+ "Mat border width (inches)": [
+  "micro"
+ ],
+ "Mat outer size:": [
+  "micro"
+ ],
+ "Match": [
+  "micro"
+ ],
+ "Matches:": [
+  "micro"
+ ],
+ "Maturity amount:": [
+  "compound"
+ ],
+ "Maturity:": [
+  "ppf"
+ ],
+ "Max size (KB)": [
+  "imgfit"
+ ],
+ "Maximum": [
+  "micro"
+ ],
+ "Maximum ad cost per sale:": [
+  "micro"
+ ],
+ "Maximum characters per line": [
+  "micro"
+ ],
+ "Maximum daily sales (units)": [
+  "micro"
+ ],
+ "Maximum lead time (days)": [
+  "micro"
+ ],
+ "Maximum marks per practical": [
+  "micro"
+ ],
+ "Meaning": [
+  "micro"
+ ],
+ "Medium boxes (0.06 m³ each)": [
+  "micro"
+ ],
+ "Menu price for target:": [
+  "micro"
+ ],
+ "Message (optional)": [
+  "qr"
+ ],
+ "Meta description (SEO)": [
+  "micro"
+ ],
+ "Meta descriptions (one per line)": [
+  "micro"
+ ],
+ "Metro city (50%)": [
+  "hra"
+ ],
+ "Microwave oven (1200 W)": [
+  "micro"
+ ],
+ "Mid-roll 1": [
+  "micro"
+ ],
+ "Mid-roll 2": [
+  "micro"
+ ],
+ "Mileage (km per litre)": [
+  "micro"
+ ],
+ "Mileage:": [
+  "micro"
+ ],
+ "Minify": [
+  "json"
+ ],
+ "Minimum": [
+  "micro"
+ ],
+ "Minimum QR size:": [
+  "micro"
+ ],
+ "Minimum duration:": [
+  "micro"
+ ],
+ "Minimum envelope size:": [
+  "micro"
+ ],
+ "Missing alt:": [
+  "micro"
+ ],
+ "Mobile": [
+  "micro"
+ ],
+ "Model width (mm)": [
+  "img3d"
+ ],
+ "Moderate (3-5 days/week)": [
+  "calorie"
+ ],
+ "Molar mass (g/mol)": [
+  "micro"
+ ],
+ "Molarity:": [
+  "micro"
+ ],
+ "Moles:": [
+  "micro"
+ ],
+ "Mon Dec 07 2026 09:00:00": [
+  "micro"
+ ],
+ "Mon Dec 07 2026 09:15:00": [
+  "micro"
+ ],
+ "Mon Dec 07 2026 09:30:00": [
+  "micro"
+ ],
+ "Mon Dec 07 2026 09:45:00": [
+  "micro"
+ ],
+ "Mon Dec 07 2026 10:00:00": [
+  "micro"
+ ],
+ "Monday": [
+  "micro"
+ ],
+ "Monthly churn (%)": [
+  "micro"
+ ],
+ "Monthly contribution (₹)": [
+  "nps"
+ ],
+ "Monthly in-hand before income tax:": [
+  "salary"
+ ],
+ "Monthly investment (₹)": [
+  "sip"
+ ],
+ "Monthly withdrawal (₹)": [
+  "swp"
+ ],
+ "Montserrat + Merriweather": [
+  "fontpair"
+ ],
+ "Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1": [
+  "micro"
+ ],
+ "Music and entertainment (10%)": [
+  "micro"
+ ],
+ "Net amount: ₹1,000": [
+  "gst"
+ ],
+ "Net payout:": [
+  "micro"
+ ],
+ "Net revenue kept:": [
+  "micro"
+ ],
+ "Network name": [
+  "qr"
+ ],
+ "New pan": [
+  "micro"
+ ],
+ "New pan area:": [
+  "micro"
+ ],
+ "New random word": [
+  "games"
+ ],
+ "New salary": [
+  "micro"
+ ],
+ "New size: diameter or side (cm); length for rectangle": [
+  "micro"
+ ],
+ "New width (cm, rectangle only)": [
+  "micro"
+ ],
+ "New width (px)": [
+  "imgresize"
+ ],
+ "Newest:": [
+  "micro"
+ ],
+ "Next birthday in 27 days": [
+  "age"
+ ],
+ "Next runs (your local time)": [
+  "micro"
+ ],
+ "No signup is needed.": [
+  "micro"
+ ],
+ "Non-metro (40%)": [
+  "hra"
+ ],
+ "Notes": [
+  "micro"
+ ],
+ "Number of Pomodoros": [
+  "micro"
+ ],
+ "Number of appliances": [
+  "micro"
+ ],
+ "Number of coats": [
+  "micro"
+ ],
+ "Number of colors": [
+  "micro"
+ ],
+ "Number of drinks": [
+  "micro"
+ ],
+ "Number of fish:": [
+  "micro"
+ ],
+ "Number of guests": [
+  "micro"
+ ],
+ "Number of mid-roll breaks": [
+  "micro"
+ ],
+ "Number of orders": [
+  "micro"
+ ],
+ "Number of pieces": [
+  "micro"
+ ],
+ "Number of servings": [
+  "micro"
+ ],
+ "Number of slides": [
+  "micro"
+ ],
+ "Number of topics": [
+  "micro"
+ ],
+ "Number of words": [
+  "micro"
+ ],
+ "Numbered outline": [
+  "micro"
+ ],
+ "Of number": [
+  "percent"
+ ],
+ "Offsets:": [
+  "micro"
+ ],
+ "Old regime only: deductions like 80C, 80D (₹)": [
+  "tax"
+ ],
+ "Old salary": [
+  "micro"
+ ],
+ "Oldest:": [
+  "micro"
+ ],
+ "One": [
+  "micro"
+ ],
+ "One H1 per page": [
+  "micro"
+ ],
+ "One card per line: term - definition": [
+  "micro"
+ ],
+ "One per line: Name | URL": [
+  "micro"
+ ],
+ "One per line: Question | Answer": [
+  "micro"
+ ],
+ "One per line: from, to, status": [
+  "micro"
+ ],
+ "One per line: length title (mm:ss Title)": [
+  "micro"
+ ],
+ "One per line: page URL, canonical URL": [
+  "micro"
+ ],
+ "Online store": [
+  "micro"
+ ],
+ "Only in A (1)": [
+  "micro"
+ ],
+ "Only in B (1)": [
+  "micro"
+ ],
+ "Only unlock files you own or have permission to unlock.": [
+  "unlock"
+ ],
+ "Operating system:": [
+  "micro"
+ ],
+ "Or a date and time (YYYY-MM-DD HH:MM, UTC)": [
+  "micro"
+ ],
+ "Or a time to convert to frames (mm:ss)": [
+  "micro"
+ ],
+ "Or centimetres to pixels": [
+  "px2cm"
+ ],
+ "Or increment percentage (%)": [
+  "micro"
+ ],
+ "Or upload a signature image (optional)": [
+  "sign"
+ ],
+ "Order 12 and 345": [
+  "regex"
+ ],
+ "Orders returned": [
+  "micro"
+ ],
+ "Orders shipped": [
+  "micro"
+ ],
+ "Orientation:": [
+  "micro"
+ ],
+ "Original pan": [
+  "micro"
+ ],
+ "Original pan area:": [
+  "micro"
+ ],
+ "Original servings": [
+  "micro"
+ ],
+ "Original size: diameter or side (cm); length for rectangle": [
+  "micro"
+ ],
+ "Original width (cm, rectangle only)": [
+  "micro"
+ ],
+ "Oswald + Open Sans": [
+  "fontpair"
+ ],
+ "Other costs (10%)": [
+  "micro"
+ ],
+ "Other costs per order (shipping, fees)": [
+  "micro"
+ ],
+ "Overtime pay:": [
+  "micro"
+ ],
+ "PDF password (if it asks to open)": [
+  "unlock"
+ ],
+ "PF calculated on": [
+  "salary"
+ ],
+ "PNG": [
+  "imgconvert"
+ ],
+ "Pace per km:": [
+  "micro"
+ ],
+ "Pace per mile:": [
+  "micro"
+ ],
+ "Page URL": [
+  "meta"
+ ],
+ "Page number": [
+  "sign"
+ ],
+ "Page speed tested (Core Web Vitals)": [
+  "micro"
+ ],
+ "Page title": [
+  "meta"
+ ],
+ "Pages to keep (e.g. 1-3,5)": [
+  "pdfsplit"
+ ],
+ "Paint needed:": [
+  "micro"
+ ],
+ "Palm Street Crew": [
+  "micro"
+ ],
+ "Parameter": [
+  "micro"
+ ],
+ "Paraphrase": [
+  "paraphrase"
+ ],
+ "Paste JSON and choose an action.": [
+  "json"
+ ],
+ "Paste Kruti Dev text": [
+  "krutidev"
+ ],
+ "Paste a direct link to a file you have the right to download.": [
+  "dlvideo"
+ ],
+ "Paste chapters (one per line: 0:00 Intro)": [
+  "micro"
+ ],
+ "Paste hreflang link tags": [
+  "micro"
+ ],
+ "Paste or type the text you want to reword": [
+  "paraphrase"
+ ],
+ "Path:": [
+  "micro"
+ ],
+ "Paths to block (one per line)": [
+  "robotstxt"
+ ],
+ "Patrick Hand": [
+  "hand"
+ ],
+ "Payee name": [
+  "qr"
+ ],
+ "Paying customers": [
+  "micro"
+ ],
+ "Payload": [
+  "micro"
+ ],
+ "Peak sun hours per day": [
+  "micro"
+ ],
+ "Per day:": [
+  "micro"
+ ],
+ "Per month:": [
+  "micro"
+ ],
+ "Per order:": [
+  "micro"
+ ],
+ "Per product:": [
+  "micro"
+ ],
+ "Per year:": [
+  "micro"
+ ],
+ "Percent used to buy annuity (minimum 40)": [
+  "nps"
+ ],
+ "Percentage (%)": [
+  "percent"
+ ],
+ "Percentage:": [
+  "micro"
+ ],
+ "Pharmacode (number 3 to 131070)": [
+  "barcode"
+ ],
+ "Phone numbers (one per line)": [
+  "micro"
+ ],
+ "Phone with country code": [
+  "qr"
+ ],
+ "Photo height (inches)": [
+  "micro"
+ ],
+ "Photo size:": [
+  "micro"
+ ],
+ "Photo width (inches)": [
+  "micro"
+ ],
+ "Photography and video (10%)": [
+  "micro"
+ ],
+ "Pieces across the fabric width:": [
+  "micro"
+ ],
+ "Pixels": [
+  "px2cm"
+ ],
+ "Pixels to export:": [
+  "micro"
+ ],
+ "Plants that fit (approx.):": [
+  "micro"
+ ],
+ "Plants you want": [
+  "micro"
+ ],
+ "Platform": [
+  "micro"
+ ],
+ "Playfair Display + Source Sans 3": [
+  "fontpair"
+ ],
+ "Poppins + Lora": [
+  "fontpair"
+ ],
+ "Port Gellhorn": [
+  "micro"
+ ],
+ "Portable Document Format": [
+  "micro"
+ ],
+ "Post text": [
+  "micro"
+ ],
+ "Post-roll": [
+  "micro"
+ ],
+ "Power of the appliance (watts)": [
+  "micro"
+ ],
+ "Pre-roll": [
+  "micro"
+ ],
+ "Prepaid advantage:": [
+  "micro"
+ ],
+ "Prepaid return rate (%)": [
+  "micro"
+ ],
+ "Press Start and allow location access. Use outdoors for the best signal.": [
+  "games"
+ ],
+ "Pricing plans": [
+  "micro"
+ ],
+ "Principal (₹)": [
+  "compound"
+ ],
+ "Print resolution (DPI)": [
+  "micro"
+ ],
+ "Privacy policy": [
+  "micro"
+ ],
+ "Process": [
+  "micro"
+ ],
+ "Product cost": [
+  "micro"
+ ],
+ "Professional tax per month (₹)": [
+  "salary"
+ ],
+ "Profit margin:": [
+  "micro"
+ ],
+ "Profit on bundle:": [
+  "micro"
+ ],
+ "Profit per order:": [
+  "micro"
+ ],
+ "Profit per serving:": [
+  "micro"
+ ],
+ "Progress to 4,000 hours:": [
+  "micro"
+ ],
+ "Project length (cm)": [
+  "micro"
+ ],
+ "Project price:": [
+  "micro"
+ ],
+ "Project width (cm)": [
+  "micro"
+ ],
+ "Protect PDF": [
+  "protect"
+ ],
+ "Protocol:": [
+  "micro"
+ ],
+ "QR modules per side (version 1 = 21, 2 = 25, 3 = 29)": [
+  "micro"
+ ],
+ "RGB: 200, 48, 26": [
+  "color"
+ ],
+ "Raleway + Roboto": [
+  "fontpair"
+ ],
+ "Rate (% per year)": [
+  "compound"
+ ],
+ "Rate per unit (for savings)": [
+  "micro"
+ ],
+ "Rate per unit (kWh)": [
+  "micro"
+ ],
+ "Rates vary by niche, region and deliverables. Use as a starting point for negotiation.": [
+  "micro"
+ ],
+ "Reading speed (characters per second)": [
+  "micro"
+ ],
+ "Recommended range:": [
+  "micro"
+ ],
+ "Rectangle": [
+  "micro"
+ ],
+ "Refrigerator (150 W)": [
+  "micro"
+ ],
+ "Regular pay:": [
+  "micro"
+ ],
+ "Relief height (mm)": [
+  "img3d"
+ ],
+ "Remove background": [
+  "bgremove"
+ ],
+ "Removed": [
+  "micro"
+ ],
+ "Removed 0 duplicates.": [
+  "dedupe"
+ ],
+ "Rent paid per year (₹)": [
+  "hra"
+ ],
+ "Reorder point:": [
+  "micro"
+ ],
+ "Reset results": [
+  "games"
+ ],
+ "Reset trip": [
+  "games"
+ ],
+ "Resize": [
+  "imgresize"
+ ],
+ "Resolution": [
+  "vcompress"
+ ],
+ "Resolution A": [
+  "micro"
+ ],
+ "Resolution B": [
+  "micro"
+ ],
+ "Return rate:": [
+  "micro"
+ ],
+ "Revenue lost to churn per month:": [
+  "micro"
+ ],
+ "Revenue returned:": [
+  "micro"
+ ],
+ "Revision days to reserve": [
+  "micro"
+ ],
+ "Roll length (m)": [
+  "micro"
+ ],
+ "Roll width (m)": [
+  "micro"
+ ],
+ "Rolls needed (10% extra):": [
+  "micro"
+ ],
+ "Room length (m)": [
+  "micro"
+ ],
+ "Room width (m)": [
+  "micro"
+ ],
+ "Rosalia \"Tide\" Kessler": [
+  "micro"
+ ],
+ "Rotate by": [
+  "pdfrotate"
+ ],
+ "Round": [
+  "micro"
+ ],
+ "Row numbers": [
+  "micro"
+ ],
+ "Rows (1 to 4)": [
+  "micro"
+ ],
+ "Rows:": [
+  "micro"
+ ],
+ "Rule of thumb: distance divided by 10. Add a quiet zone of 4 modules.": [
+  "micro"
+ ],
+ "Rules:": [
+  "micro"
+ ],
+ "Rupees One Lakh Twenty Three Thousand Four Hundred Fifty Six and Fifty Paise Only": [
+  "numwords"
+ ],
+ "SELECT id, name, email FROM users u LEFT JOIN orders o ON o.user_id=u.id WHERE u.active=1 AND o.total>100 GROUP BY u.id ORDER BY name LIMIT 10": [
+  "micro"
+ ],
+ "SEO": [
+  "micro"
+ ],
+ "SHA-1": [
+  "micro"
+ ],
+ "SHA-256": [
+  "micro"
+ ],
+ "SHA-384": [
+  "micro"
+ ],
+ "SHA-512": [
+  "micro"
+ ],
+ "SQL query": [
+  "micro"
+ ],
+ "Safari 17.4": [
+  "micro"
+ ],
+ "Safe area:": [
+  "micro"
+ ],
+ "Safe margin (mm)": [
+  "micro"
+ ],
+ "Safety stock:": [
+  "micro"
+ ],
+ "Salaried (standard deduction)": [
+  "tax"
+ ],
+ "Salary after 10% hike:": [
+  "micro"
+ ],
+ "Saturday": [
+  "micro"
+ ],
+ "Scale factor:": [
+  "micro"
+ ],
+ "Scale the recipe by:": [
+  "micro"
+ ],
+ "Scanning distance (cm)": [
+  "micro"
+ ],
+ "Scene lengths in seconds (comma separated)": [
+  "micro"
+ ],
+ "Scenes:": [
+  "micro"
+ ],
+ "Score needed on the remaining 40%:": [
+  "micro"
+ ],
+ "Score out of 25:": [
+  "micro"
+ ],
+ "Scores and weights (score, weight per line)": [
+  "micro"
+ ],
+ "Search Console verified": [
+  "micro"
+ ],
+ "Second file": [
+  "micro"
+ ],
+ "Sedentary": [
+  "calorie"
+ ],
+ "Seeds sown in the test": [
+  "micro"
+ ],
+ "Seeds that germinated": [
+  "micro"
+ ],
+ "Seeds to sow:": [
+  "micro"
+ ],
+ "Selling price": [
+  "micro"
+ ],
+ "Sentence case": [
+  "case"
+ ],
+ "Separator": [
+  "micro"
+ ],
+ "Separator in your lines": [
+  "micro"
+ ],
+ "Session length (minutes)": [
+  "micro"
+ ],
+ "Set a password": [
+  "protect"
+ ],
+ "Sex": [
+  "calorie"
+ ],
+ "Shadow color": [
+  "micro"
+ ],
+ "Shares": [
+  "micro"
+ ],
+ "Sheet height (mm)": [
+  "micro"
+ ],
+ "Sheet width (mm)": [
+  "micro"
+ ],
+ "Shipping cost (one way)": [
+  "micro"
+ ],
+ "Shipping or other fee": [
+  "micro"
+ ],
+ "Short break (minutes)": [
+  "micro"
+ ],
+ "Show the number under the bars": [
+  "barcode"
+ ],
+ "Sign PDF": [
+  "sign"
+ ],
+ "Signature width (% of page)": [
+  "sign"
+ ],
+ "Simple": [
+  "paraphrase"
+ ],
+ "Site type": [
+  "micro"
+ ],
+ "Site works on mobile and desktop": [
+  "micro"
+ ],
+ "Sitemap URL": [
+  "robotstxt"
+ ],
+ "Sitemap XML": [
+  "micro"
+ ],
+ "Sitemap XML or URL list": [
+  "micro"
+ ],
+ "Size of one module:": [
+  "micro"
+ ],
+ "Slug": [
+  "micro"
+ ],
+ "Small boxes (0.03 m³ each)": [
+  "micro"
+ ],
+ "Smallest file": [
+  "vcompress"
+ ],
+ "Smallest standard fit:": [
+  "micro"
+ ],
+ "Smuggler": [
+  "micro"
+ ],
+ "Soil depth (cm)": [
+  "micro"
+ ],
+ "Soil volume:": [
+  "micro"
+ ],
+ "Solvent to add:": [
+  "micro"
+ ],
+ "Source frame rate (fps)": [
+  "micro"
+ ],
+ "Source frames:": [
+  "micro"
+ ],
+ "Space Grotesk + Inter": [
+  "fontpair"
+ ],
+ "Space above the head:": [
+  "micro"
+ ],
+ "Space taken by substrate and decor (%)": [
+  "micro"
+ ],
+ "Spacing between plants (cm)": [
+  "micro"
+ ],
+ "Speak": [
+  "tts"
+ ],
+ "Speed unit": [
+  "micro"
+ ],
+ "Speed:": [
+  "micro"
+ ],
+ "Spell-check and proofread all pages": [
+  "micro"
+ ],
+ "Split": [
+  "micro"
+ ],
+ "Square": [
+  "micro"
+ ],
+ "Square grid": [
+  "micro"
+ ],
+ "Standard": [
+  "paraphrase"
+ ],
+ "Standard frame to buy:": [
+  "micro"
+ ],
+ "Start by:": [
+  "micro"
+ ],
+ "Start date": [
+  "micro"
+ ],
+ "Start quiz": [
+  "games"
+ ],
+ "Start time (HH:MM)": [
+  "micro"
+ ],
+ "Started as a lookout in Port Gellhorn and now knows who owes what to whom.": [
+  "micro"
+ ],
+ "Started as a lookout in Vice City and now knows who owes what to whom.": [
+  "micro"
+ ],
+ "Starting corpus (₹)": [
+  "swp"
+ ],
+ "Starting monthly SIP (₹)": [
+  "stepsip"
+ ],
+ "Starts": [
+  "micro"
+ ],
+ "Status": [
+  "micro"
+ ],
+ "Statutory cap (INR 15,000 wage)": [
+  "salary"
+ ],
+ "Still to study:": [
+  "micro"
+ ],
+ "Stop": [
+  "tts"
+ ],
+ "Stopping distance assumes 1.5 s reaction time and 0.7 road friction. Real distances vary with tyres, weather and load.": [
+  "micro"
+ ],
+ "Street crew": [
+  "micro"
+ ],
+ "Strength:": [
+  "micro"
+ ],
+ "Structured data added where useful": [
+  "micro"
+ ],
+ "Studio": [
+  "micro"
+ ],
+ "Study hours per day": [
+  "micro"
+ ],
+ "Study sessions:": [
+  "micro"
+ ],
+ "Subscribers in 1 year:": [
+  "micro"
+ ],
+ "Subtitle text": [
+  "micro"
+ ],
+ "Suggested unit:": [
+  "micro"
+ ],
+ "Sunday": [
+  "micro"
+ ],
+ "Sunday, 1 June 2025 at 09:00": [
+  "micro"
+ ],
+ "Sunday, 1 June 2025 at 14:30": [
+  "micro"
+ ],
+ "Switch to mph": [
+  "games"
+ ],
+ "System efficiency (%)": [
+  "micro"
+ ],
+ "System size (kW)": [
+  "micro"
+ ],
+ "TTF / OTF (desktop font)": [
+  "fontconv"
+ ],
+ "Table name": [
+  "micro"
+ ],
+ "Tags found:": [
+  "micro"
+ ],
+ "Tank shape": [
+  "micro"
+ ],
+ "Tank water volume (litres)": [
+  "micro"
+ ],
+ "Target file size (MB)": [
+  "micro"
+ ],
+ "Target food cost (%)": [
+  "micro"
+ ],
+ "Target frame rate (fps)": [
+  "micro"
+ ],
+ "Target grade (%)": [
+  "micro"
+ ],
+ "Target level (dB or LUFS)": [
+  "micro"
+ ],
+ "Tax on commission (%)": [
+  "micro"
+ ],
+ "Tax on commission:": [
+  "micro"
+ ],
+ "Tax: ₹93,750 + 4% cess ₹3,750": [
+  "tax"
+ ],
+ "Taxable HRA: ₹0": [
+  "hra"
+ ],
+ "Taxable income: ₹14,25,000": [
+  "tax"
+ ],
+ "Technical": [
+  "micro"
+ ],
+ "Television LED (100 W)": [
+  "micro"
+ ],
+ "Temperature (-100 cool to 100 warm)": [
+  "micro"
+ ],
+ "Tenure drops from 240 to": [
+  "prepay"
+ ],
+ "Terms and conditions": [
+  "micro"
+ ],
+ "Text or HTML": [
+  "micro"
+ ],
+ "Text or entities": [
+  "micro"
+ ],
+ "Text to scan": [
+  "micro"
+ ],
+ "The quick brown fox jumps over the lazy dog. A readable body paragraph to preview the pairing.": [
+  "fontpair"
+ ],
+ "Theatre (0.5 m² per person)": [
+  "micro"
+ ],
+ "Thickness (cm)": [
+  "micro"
+ ],
+ "This checks format only, not whether the name is available.": [
+  "micro"
+ ],
+ "This is": [
+  "micro"
+ ],
+ "This is a long subtitle line that needs to be broken into balanced lines for easier reading on screen.": [
+  "micro"
+ ],
+ "This page URL (optional)": [
+  "micro"
+ ],
+ "This tool rewrites words and phrases with a built-in synonym engine on your device. It is not AI, so always read the result and fix any awkward wording. Press Paraphrase again for a different version.": [
+  "paraphrase"
+ ],
+ "Thu Apr 20 2028": [
+  "micro"
+ ],
+ "Thu Mar 07 2030": [
+  "micro"
+ ],
+ "Thursday": [
+  "micro"
+ ],
+ "TikTok": [
+  "micro"
+ ],
+ "TikTok caption": [
+  "micro"
+ ],
+ "Tile length (cm)": [
+  "micro"
+ ],
+ "Tile width (cm)": [
+  "micro"
+ ],
+ "Tiles to buy:": [
+  "micro"
+ ],
+ "Tiles without wastage:": [
+  "micro"
+ ],
+ "Time saved by overlapping:": [
+  "micro"
+ ],
+ "Time taken (minutes)": [
+  "micro"
+ ],
+ "Time to travel 120 km at this speed:": [
+  "micro"
+ ],
+ "Title Case": [
+  "case"
+ ],
+ "To time zone": [
+  "micro"
+ ],
+ "Tolerance (higher removes more)": [
+  "bgremove"
+ ],
+ "Tom & Jerry &copy; 2025 – “quotes” €5 &lt;b&gt;": [
+  "micro"
+ ],
+ "Tom & Jerry © 2025 – “quotes” €5 <b>": [
+  "micro"
+ ],
+ "Tom &amp; Jerry &amp;copy; 2025 &ndash; &ldquo;quotes&rdquo; &euro;5 &amp;lt;b&amp;gt;": [
+  "micro"
+ ],
+ "Top (px)": [
+  "crop"
+ ],
+ "Top and left margin (mm)": [
+  "micro"
+ ],
+ "Top speed": [
+  "games"
+ ],
+ "Total bitrate:": [
+  "micro"
+ ],
+ "Total boxes:": [
+  "micro"
+ ],
+ "Total break time:": [
+  "micro"
+ ],
+ "Total budget": [
+  "micro"
+ ],
+ "Total calendar days:": [
+  "micro"
+ ],
+ "Total fees and costs besides product:": [
+  "micro"
+ ],
+ "Total fish length supported:": [
+  "micro"
+ ],
+ "Total frames": [
+  "micro"
+ ],
+ "Total hours needed": [
+  "micro"
+ ],
+ "Total ingredient cost": [
+  "micro"
+ ],
+ "Total interest: ₹1,95,715.15": [
+  "emi"
+ ],
+ "Total interest: ₹10,82,775.76": [
+  "emi"
+ ],
+ "Total interest: ₹2,45,501.31": [
+  "emi"
+ ],
+ "Total length with crossfades:": [
+  "micro"
+ ],
+ "Total length:": [
+  "micro"
+ ],
+ "Total pay:": [
+  "micro"
+ ],
+ "Total payment: ₹11,95,715.15": [
+  "emi"
+ ],
+ "Total payment: ₹12,45,501.31": [
+  "emi"
+ ],
+ "Total payment: ₹20,82,775.76": [
+  "emi"
+ ],
+ "Total product cost of the bundle": [
+  "micro"
+ ],
+ "Total shipping cost paid": [
+  "micro"
+ ],
+ "Total study hours:": [
+  "micro"
+ ],
+ "Total study time needed (minutes)": [
+  "micro"
+ ],
+ "Total tax:": [
+  "tax"
+ ],
+ "Total this week:": [
+  "micro"
+ ],
+ "Total time with breaks:": [
+  "micro"
+ ],
+ "Total views": [
+  "micro"
+ ],
+ "Total volume:": [
+  "micro"
+ ],
+ "Total wall width or room perimeter (m)": [
+  "micro"
+ ],
+ "Total weight:": [
+  "micro"
+ ],
+ "Track": [
+  "micro"
+ ],
+ "Track lengths (mm:ss, one per line)": [
+  "micro"
+ ],
+ "Triangular (staggered)": [
+  "micro"
+ ],
+ "Tries": [
+  "games"
+ ],
+ "Trim height (mm)": [
+  "micro"
+ ],
+ "Trim size:": [
+  "micro"
+ ],
+ "Trim width (mm)": [
+  "micro"
+ ],
+ "Trip distance (km)": [
+  "micro"
+ ],
+ "Trip fuel cost:": [
+  "micro"
+ ],
+ "Tue Nov 14 2023 22:13:20 GMT+0000 (Coordinated Universal Time)": [
+  "micro"
+ ],
+ "Tue, 14 Nov 2023 22:13:20 GMT": [
+  "micro"
+ ],
+ "Tuesday": [
+  "micro"
+ ],
+ "Two": [
+  "micro"
+ ],
+ "Type": [
+  "micro"
+ ],
+ "Type in English letters (for example: namaste, kaise ho aap)": [
+  "hindi"
+ ],
+ "Type your text": [
+  "fancy"
+ ],
+ "Typed signature": [
+  "sign"
+ ],
+ "Typical power:": [
+  "micro"
+ ],
+ "Typical share": [
+  "micro"
+ ],
+ "U+0020": [
+  "micro"
+ ],
+ "U+0048": [
+  "micro"
+ ],
+ "U+0065": [
+  "micro"
+ ],
+ "U+006C": [
+  "micro"
+ ],
+ "U+006F": [
+  "micro"
+ ],
+ "U+00E9": [
+  "micro"
+ ],
+ "U+1F600": [
+  "micro"
+ ],
+ "U+200B": [
+  "micro"
+ ],
+ "U+20AC": [
+  "micro"
+ ],
+ "UPC-A (11 or 12 digits, US retail)": [
+  "barcode"
+ ],
+ "UPI ID": [
+  "qr"
+ ],
+ "UPPERCASE": [
+  "case"
+ ],
+ "URL": [
+  "micro"
+ ],
+ "URLs (one per line)": [
+  "micro"
+ ],
+ "URLs:": [
+  "micro"
+ ],
+ "US gallons of water:": [
+  "micro"
+ ],
+ "US gallons:": [
+  "micro"
+ ],
+ "US miles per gallon:": [
+  "micro"
+ ],
+ "UTC": [
+  "micro"
+ ],
+ "UTC+0 and UTC+5.5": [
+  "micro"
+ ],
+ "UTC:": [
+  "micro"
+ ],
+ "UTF-8 bytes": [
+  "micro"
+ ],
+ "Unique after normalising:": [
+  "micro"
+ ],
+ "Unique numbers only": [
+  "micro"
+ ],
+ "Unique title and meta description on every page": [
+  "micro"
+ ],
+ "Unit": [
+  "micro"
+ ],
+ "Units per day:": [
+  "micro"
+ ],
+ "Units per month:": [
+  "micro"
+ ],
+ "Unix timestamp": [
+  "micro"
+ ],
+ "Unlock PDF": [
+  "unlock"
+ ],
+ "Unofficial fan quiz. Not affiliated with Rockstar Games or Take-Two Interactive.": [
+  "games"
+ ],
+ "Unused width / height:": [
+  "micro"
+ ],
+ "Upscale image": [
+  "upscale"
+ ],
+ "Usable floor area (m²)": [
+  "micro"
+ ],
+ "User-Agent string": [
+  "micro"
+ ],
+ "User-agent: * Allow: / Disallow: /admin/ Sitemap: https://example.com/sitemap-index.xml": [
+  "micro"
+ ],
+ "User-agent: * Disallow: /admin/ Sitemap: https://example.com/sitemap.xml": [
+  "robotstxt"
+ ],
+ "Username": [
+  "micro"
+ ],
+ "V1:": [
+  "micro"
+ ],
+ "V1: volume of stock": [
+  "micro"
+ ],
+ "V2: final volume": [
+  "micro"
+ ],
+ "Valid ISBN-13": [
+  "micro"
+ ],
+ "Value to encode": [
+  "barcode"
+ ],
+ "Venue and food (50%)": [
+  "micro"
+ ],
+ "Vertical gap (mm)": [
+  "micro"
+ ],
+ "Vertical position (% from top)": [
+  "sign"
+ ],
+ "Very active (6-7 days)": [
+  "calorie"
+ ],
+ "Vice City": [
+  "micro"
+ ],
+ "Video bitrate (Mbps)": [
+  "micro"
+ ],
+ "Video bitrate:": [
+  "micro"
+ ],
+ "Video lengths (one per line)": [
+  "micro"
+ ],
+ "Video topic or keyword": [
+  "ytags"
+ ],
+ "Videos:": [
+  "micro"
+ ],
+ "View-based rate:": [
+  "micro"
+ ],
+ "Viewport height (px)": [
+  "micro"
+ ],
+ "Viewport width (px)": [
+  "micro"
+ ],
+ "Views": [
+  "micro"
+ ],
+ "Views needed for 4,000 hours:": [
+  "micro"
+ ],
+ "Volume of solution (L)": [
+  "micro"
+ ],
+ "Volume:": [
+  "micro"
+ ],
+ "WBFT-2025-0001": [
+  "barcode"
+ ],
+ "WOFF": [
+  "fontconv"
+ ],
+ "WOFF2 (best for websites)": [
+  "fontconv"
+ ],
+ "Wake-up time (HH:MM)": [
+  "micro"
+ ],
+ "Wall area to paint:": [
+  "micro"
+ ],
+ "Wall area:": [
+  "micro"
+ ],
+ "Wall height (m)": [
+  "micro"
+ ],
+ "Wanted servings": [
+  "micro"
+ ],
+ "Washing machine (500 W)": [
+  "micro"
+ ],
+ "Wastage (%)": [
+  "micro"
+ ],
+ "Watch time:": [
+  "micro"
+ ],
+ "Water heater (2000 W)": [
+  "micro"
+ ],
+ "Water level below the top (cm)": [
+  "micro"
+ ],
+ "Web app": [
+  "micro"
+ ],
+ "WebKit": [
+  "micro"
+ ],
+ "WebP": [
+  "imgconvert"
+ ],
+ "Website URL": [
+  "qr"
+ ],
+ "Wed Mar 13 2030": [
+  "micro"
+ ],
+ "Wednesday": [
+  "micro"
+ ],
+ "Weekly goal (hours)": [
+  "micro"
+ ],
+ "Weekly growth rate (%)": [
+  "micro"
+ ],
+ "Weekly hours:": [
+  "micro"
+ ],
+ "Weeks to reach goal:": [
+  "micro"
+ ],
+ "Weight already completed (%)": [
+  "micro"
+ ],
+ "Weighted average:": [
+  "micro"
+ ],
+ "What is a free tool?": [
+  "micro"
+ ],
+ "What is a free tool? | A tool you can use without paying. Do I need to sign up? | No signup is needed.": [
+  "micro"
+ ],
+ "What it is:": [
+  "micro"
+ ],
+ "What you do": [
+  "igbio"
+ ],
+ "Where are you going this late at night?": [
+  "micro"
+ ],
+ "Width (cm)": [
+  "micro"
+ ],
+ "Width (m)": [
+  "micro"
+ ],
+ "Width (mm)": [
+  "litho"
+ ],
+ "Width in cm (rectangle only)": [
+  "micro"
+ ],
+ "Width of each piece (cm)": [
+  "micro"
+ ],
+ "With 10% extra:": [
+  "micro"
+ ],
+ "With alt text:": [
+  "micro"
+ ],
+ "With extra:": [
+  "micro"
+ ],
+ "Words": [
+  "micro"
+ ],
+ "Words per sentence:": [
+  "micro"
+ ],
+ "Work weeks at 30 hrs/week:": [
+  "micro"
+ ],
+ "Working days needed:": [
+  "micro"
+ ],
+ "Working days:": [
+  "micro"
+ ],
+ "Worsted": [
+  "micro"
+ ],
+ "Write or paste your post here": [
+  "micro"
+ ],
+ "Write your text here": [
+  "hand"
+ ],
+ "X (Twitter) post": [
+  "micro"
+ ],
+ "XML": [
+  "micro"
+ ],
+ "XML sitemap submitted to Google Search Console": [
+  "micro"
+ ],
+ "Yarn weight": [
+  "micro"
+ ],
+ "Yearly deposit (₹, max INR 1,50,000)": [
+  "ppf"
+ ],
+ "Yearly saving:": [
+  "micro"
+ ],
+ "Yearly step-up (%)": [
+  "stepsip"
+ ],
+ "Years of service": [
+  "gratuity"
+ ],
+ "YouTube Shorts": [
+  "micro"
+ ],
+ "YouTube description": [
+  "micro"
+ ],
+ "YouTube title": [
+  "micro"
+ ],
+ "Your heading": [
+  "fontpair"
+ ],
+ "Your lines": [
+  "dedupe"
+ ],
+ "Your local time:": [
+  "micro"
+ ],
+ "Your name or brand": [
+  "igbio"
+ ],
+ "Your result appears here.": [
+  "imgcompress"
+ ],
+ "Your text (up to 20,000 characters)": [
+  "paraphrase"
+ ],
+ "Zoya Mehta": [
+  "names"
+ ],
+ "a9cd387f-990c-405c-8e9f-2c58cdf53774 27e7ff8e-8737-4f3c-9572-8bd3589e6d93 2d2b07d5-8a3c-4a9c-a88a-871b82729612 20386829-063e-4d21-862d-426998ba9a57 b427c3fb-dd2b-41b7-8474-b03414a0ecb1": [
+  "uuid"
+ ],
+ "a@x.com": [
+  "micro"
+ ],
+ "about 3-5 mm": [
+  "micro"
+ ],
+ "ana | site": [
+  "micro"
+ ],
+ "ana@site.com": [
+  "micro"
+ ],
+ "ana@site.com, raj@mail.com": [
+  "micro"
+ ],
+ "apple": [
+  "micro"
+ ],
+ "apple banana cherry": [
+  "micro"
+ ],
+ "application/pdf": [
+  "micro"
+ ],
+ "b94d27b9934d3e08a52e52d7da7dabfac484efe37a5380ee9088f7ace2efcde9": [
+  "micro"
+ ],
+ "background: linear-gradient(90deg, #c8301a, #15171c);": [
+  "grad"
+ ],
+ "bad@@mail": [
+  "micro"
+ ],
+ "banana": [
+  "micro"
+ ],
+ "banana cherry date": [
+  "micro"
+ ],
+ "bold": [
+  "micro"
+ ],
+ "c3 a9": [
+  "micro"
+ ],
+ "cache-control": [
+  "micro"
+ ],
+ "cherry": [
+  "micro"
+ ],
+ "click here": [
+  "micro"
+ ],
+ "code": [
+  "micro"
+ ],
+ "content-type": [
+  "micro"
+ ],
+ "date": [
+  "micro"
+ ],
+ "day of month": [
+  "micro"
+ ],
+ "day of week": [
+  "micro"
+ ],
+ "digits: 12345, no country code": [
+  "micro"
+ ],
+ "digits: 14155550132": [
+  "micro"
+ ],
+ "digits: 919876543210": [
+  "micro"
+ ],
+ "e2 80 8b": [
+  "micro"
+ ],
+ "e2 82 ac": [
+  "micro"
+ ],
+ "empty": [
+  "micro"
+ ],
+ "empty anchor": [
+  "micro"
+ ],
+ "every 15 minutes": [
+  "micro"
+ ],
+ "every day of month": [
+  "micro"
+ ],
+ "every month": [
+  "micro"
+ ],
+ "example.com": [
+  "micro"
+ ],
+ "exp:": [
+  "micro"
+ ],
+ "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTYiLCJuYW1lIjoiQWJoaSIsImlhdCI6MTcwMDAwMDAwMCwiZXhwIjoxODAwMDAwMDAwfQ.signature": [
+  "micro"
+ ],
+ "f0 9f 98 80": [
+  "micro"
+ ],
+ "fbclid, gclid, utm_source": [
+  "micro"
+ ],
+ "fdbd8e75a67f29f701a4e040385e2e23986303ea10239211af907fcbb83578b3e417cb71ce646efd0819dd8c088de1bd": [
+  "micro"
+ ],
+ "fits": [
+  "micro"
+ ],
+ "fits (121 left)": [
+  "micro"
+ ],
+ "fits (131 left)": [
+  "micro"
+ ],
+ "fits (2171 left)": [
+  "micro"
+ ],
+ "fits (251 left)": [
+  "micro"
+ ],
+ "fits (2971 left)": [
+  "micro"
+ ],
+ "fits (4971 left)": [
+  "micro"
+ ],
+ "fits (63177 left)": [
+  "micro"
+ ],
+ "fits (71 left)": [
+  "micro"
+ ],
+ "foot": [
+  "unit"
+ ],
+ "free tools": [
+  "micro"
+ ],
+ "generic": [
+  "micro"
+ ],
+ "good": [
+  "micro"
+ ],
+ "gulf-fish-band-cart-care": [
+  "micro"
+ ],
+ "hello world": [
+  "micro"
+ ],
+ "hour": [
+  "micro"
+ ],
+ "how to cook pasta, how to cook pasta tutorial, how to cook pasta for beginners, how to cook pasta step by step, how to cook pasta 2026, best how to cook pasta, how to cook pasta tips, how to cook pasta in hindi, how to cook pasta explained, easy how to cook pasta, how to cook pasta guide": [
+  "ytags"
+ ],
+ "how-to-choose-the-best-free-online-tools-for-your-small-business-in-2025": [
+  "micro"
+ ],
+ "https:": [
+  "micro"
+ ],
+ "https://example.com/": [
+  "micro"
+ ],
+ "https://example.com/?utm_campaign=z": [
+  "micro"
+ ],
+ "https://example.com/a/, https://example.com/a/ http://example.com/b, https://example.com/b/ https://www.example.com/c/, https://example.com/c/": [
+  "micro"
+ ],
+ "https://example.com/blog/how-to-choose-the-best-free-online-tools-for-your-small-business-in-2025/ https://example.com/About_Us": [
+  "micro"
+ ],
+ "https://example.com/p?id=7": [
+  "micro"
+ ],
+ "https://example.com/p?id=7&fbclid=abc&gclid=xyz&utm_source=mail": [
+  "micro"
+ ],
+ "https://example.com/page/?id=5": [
+  "micro"
+ ],
+ "https://example.com/page/?id=5 https://example.com/": [
+  "micro"
+ ],
+ "https://example.com/page/?utm_source=x&utm_medium=y&id=5": [
+  "micro"
+ ],
+ "https://example.com/page/?utm_source=x&utm_medium=y&id=5 https://example.com/?utm_campaign=z": [
+  "micro"
+ ],
+ "https://other.com/": [
+  "micro"
+ ],
+ "iOS 17.4": [
+  "micro"
+ ],
+ "iat:": [
+  "micro"
+ ],
+ "id,email 1,a@x.com 2,b@x.com 3,a@x.com": [
+  "micro"
+ ],
+ "id,name,city 1,Asha,Pune 2,Ravi,Delhi": [
+  "micro"
+ ],
+ "image/vnd.adobe.photoshop": [
+  "micro"
+ ],
+ "inch": [
+  "unit"
+ ],
+ "italic": [
+  "micro"
+ ],
+ "knots": [
+  "micro"
+ ],
+ "letter": [
+  "micro"
+ ],
+ "lowercase": [
+  "case"
+ ],
+ "matches": [
+  "regex"
+ ],
+ "max-age=63072000": [
+  "micro"
+ ],
+ "mile": [
+  "unit"
+ ],
+ "minute": [
+  "micro"
+ ],
+ "month": [
+  "micro"
+ ],
+ "name: demo tags: - a - b nested: on: true count: 3": [
+  "micro"
+ ],
+ "name@example.com": [
+  "micro"
+ ],
+ "name@example.com bad@@mail user@gmial.com": [
+  "micro"
+ ],
+ "name|price|qty --|--|-- Apple|1.20|10 Banana|0.5|120": [
+  "micro"
+ ],
+ "news": [
+  "micro"
+ ],
+ "nosniff": [
+  "micro"
+ ],
+ "other": [
+  "micro"
+ ],
+ "over 60 characters, stop words": [
+  "micro"
+ ],
+ "page": [
+  "micro"
+ ],
+ "photosynthesis - how plants make food from light mitosis - cell division": [
+  "micro"
+ ],
+ "public, max-age=0": [
+  "micro"
+ ],
+ "raj | mail": [
+  "micro"
+ ],
+ "raj@mail.com": [
+  "micro"
+ ],
+ "read more": [
+  "micro"
+ ],
+ "robots.txt allows crawling": [
+  "micro"
+ ],
+ "robots.txt content": [
+  "micro"
+ ],
+ "select id,name,email from users u left join orders o on o.user_id=u.id where u.active=1 and o.total>100 group by u.id order by name limit 10": [
+  "micro"
+ ],
+ "space": [
+  "micro"
+ ],
+ "strict-transport-security": [
+  "micro"
+ ],
+ "symbol": [
+  "micro"
+ ],
+ "text/html; charset=utf-8": [
+  "micro"
+ ],
+ "tonne": [
+  "unit"
+ ],
+ "travel photographer by passion 💛 Alex": [
+  "igbio"
+ ],
+ "travel photographer ✨ DM for collabs 📩": [
+  "igbio"
+ ],
+ "uppercase, underscores (use hyphens)": [
+  "micro"
+ ],
+ "user@gmial.com": [
+  "micro"
+ ],
+ "utm_campaign": [
+  "micro"
+ ],
+ "utm_source": [
+  "micro"
+ ],
+ "utm_source, utm_medium": [
+  "micro"
+ ],
+ "x-content-type-options": [
+  "micro"
+ ],
+ "yard": [
+  "unit"
+ ],
+ "zero-width or special space": [
+  "micro"
+ ],
+ "{ \"alg\": \"HS256\", \"typ\": \"JWT\" }": [
+  "micro"
+ ],
+ "{ \"sub\": \"123456\", \"name\": \"Abhi\", \"iat\": 1700000000, \"exp\": 1800000000 }": [
+  "micro"
+ ],
+ "{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"Hello\",\"author\":{\"@type\":\"Person\",\"name\":\"Abhi\"}}": [
+  "micro"
+ ],
+ "{\"name\":\"demo\",\"tags\":[\"a\",\"b\"],\"nested\":{\"on\":true,\"count\":3}}": [
+  "micro"
+ ],
+ "| name | price | qty | | ------ | ----- | --- | | Apple | 1.20 | 10 | | Banana | 0.5 | 120 |": [
+  "micro"
+ ],
+ "µ": [
+  "symbols"
+ ],
+ "· Characters:": [
+  "words"
+ ],
+ "· Without spaces: 0 · Sentences: 0 · Reading time: 0 min": [
+  "words"
+ ],
+ "×20.23 the pixels of A": [
+  "micro"
+ ],
+ "é": [
+  "micro"
+ ],
+ "Ω": [
+  "symbols"
+ ],
+ "π": [
+  "symbols"
+ ],
+ "₹22,793.25/month": [
+  "nps"
+ ],
+ "Ⓗⓔⓛⓛⓞ Ⓦⓞⓡⓛⓓ": [
+  "fancy"
+ ],
+ "⚠ 1 URLs have no lastmod": [
+  "micro"
+ ],
+ "⚠ Chain: /old-b/ → /old-a/ → /new-a/": [
+  "micro"
+ ],
+ "⚠ Duplicates: #travel": [
+  "micro"
+ ],
+ "⚠ Email addresses: jane@example.com": [
+  "micro"
+ ],
+ "⚠ IPv4 addresses: 192.168.1.10": [
+  "micro"
+ ],
+ "⚠ Phone numbers: +1 415 555 0132 | 192.168.1.10": [
+  "micro"
+ ],
+ "⚠ Short (43): Free online tools that run in your browser.": [
+  "micro"
+ ],
+ "⚠ Short (55): Calculate loan EMI with interest and tenure in seconds.": [
+  "micro"
+ ],
+ "⚠ Too long for two lines of 42 characters. Split it into two captions.": [
+  "micro"
+ ],
+ "⚠ content-security-policy is missing": [
+  "micro"
+ ],
+ "⚠ http://example.com/b → https://example.com/b/: protocol differs, trailing slash differs": [
+  "micro"
+ ],
+ "⚠ https://example.com/a/ | https://example.com/a": [
+  "micro"
+ ],
+ "⚠ https://www.example.com/c/ → https://example.com/c/: host differs (www or domain)": [
+  "micro"
+ ],
+ "⚠ permissions-policy is missing": [
+  "micro"
+ ],
+ "⚠ referrer-policy is missing": [
+  "micro"
+ ],
+ "⚠ skips a level": [
+  "micro"
+ ],
+ "⚠ x-frame-options is missing": [
+  "micro"
+ ],
+ "✓ 1 sitemap line(s) found.": [
+  "micro"
+ ],
+ "✓ @context present.": [
+  "micro"
+ ],
+ "✓ Chapters look valid.": [
+  "micro"
+ ],
+ "✓ Exactly one H1.": [
+  "micro"
+ ],
+ "✓ Format is valid.": [
+  "micro"
+ ],
+ "✓ No problems found.": [
+  "micro"
+ ],
+ "✓ The whole site is not blocked.": [
+  "micro"
+ ],
+ "✓ Token is not expired.": [
+  "micro"
+ ],
+ "✓ Type: Article": [
+  "micro"
+ ],
+ "✓ Well-formed XML.": [
+  "micro"
+ ],
+ "✓ Within the 20-slide limit.": [
+  "micro"
+ ],
+ "✓ Within the 30 limit.": [
+  "micro"
+ ],
+ "✓ author present": [
+  "micro"
+ ],
+ "✓ headline present": [
+  "micro"
+ ],
+ "✓ https://example.com/a/ is self-canonical": [
+  "micro"
+ ],
+ "✓ strict-transport-security": [
+  "micro"
+ ],
+ "✓ x-content-type-options": [
+  "micro"
+ ],
+ "✗ 2× duplicate: free online tools that run in your browser.": [
+  "micro"
+ ],
+ "✗ Article needs \"datePublished\"": [
+  "micro"
+ ],
+ "✗ Duplicate source: /old-a/": [
+  "micro"
+ ],
+ "✗ Line 3: redirects to itself (/same/)": [
+  "micro"
+ ],
+ "𝐇𝐞𝐥𝐥𝐨 𝐖𝐨𝐫𝐥𝐝": [
+  "fancy"
+ ],
+ "𝐻𝑒𝑙𝑙𝑜 𝑊𝑜𝑟𝑙𝑑": [
+  "fancy"
+ ],
+ "𝑯𝒆𝒍𝒍𝒐 𝑾𝒐𝒓𝒍𝒅": [
+  "fancy"
+ ],
+ "𝗛𝗲𝗹𝗹𝗼 𝗪𝗼𝗿𝗹𝗱": [
+  "fancy"
+ ],
+ "𝙷𝚎𝚕𝚕𝚘 𝚆𝚘𝚛𝚕𝚍": [
+  "fancy"
+ ],
+ "📸 travel photographer Making things happen daily 🚀": [
+  "igbio"
+ ]
+}

@@ -12,3 +12,9 @@ Measured on a local build: translated tool pages grew (Hindi median 222 -> 359 w
 ## 2026-12-04 (Search Console "Alternative page with proper canonical tag")
 1. src/pages/index.astro - removed the WebSite SearchAction (Google crawled the literal /?q={search_term_string} URL; sitelinks search box is retired).
 2. vercel.json - added 44 redirects so /<lang>/category/<short>/ (es, hi, pt-br, id, ar, de, ja, zh-cn, zh-tw, ru) 301s to /<lang>/category/<name>-tools/. English short-category and www redirects were already present.
+
+3. src/layouts/Base.astro - added Google Tag Manager container GTM-T3Q9DNTR (head script + noscript after <body>).
+4. src/layouts/Base.astro - localized nav/footer category links now point to the English category page when that language has no translated category page (fixes 74 broken 404 links).
+5. src/scripts/sentences.mjs + engines.js - Word Counter sentence count now ignores abbreviation periods (Sr., Dra., Prof., Av., e.g., initials, numbers); test: npm test (scripts/test-sentences.mjs).
+6. src/scripts/engines.js - Base64 and file-tool status messages ("Done", "Not valid Base64") now translated for es, hi, pt-br, id, ar, de, ja, zh-cn, zh-tw, ru.
+7. src/scripts/ui-i18n.mjs (+ hook in engines.js mount) - tool widget interface text (labels, buttons, results, currency names via Intl) translated on localized pages for 134 common strings x 10 languages. Remaining English strings: scripts/ui-strings-todo.json. Add entries to the D table in ui-i18n.mjs.
